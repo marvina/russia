@@ -1,0 +1,15 @@
+{
+ "mcpServers": {
+ "mastergo-magic-mcp": {
+ "command": "cmd",
+ "args": (
+ "/c",
+ "npx",
+ "-y",
+ "@mastergo/magic-mcp",
+ "--token=mg_45f8628071624bc0b87f7cb56d8a8153",
+ "--url=https://mastergo.com"
+ )
+ }
+ }
+}
