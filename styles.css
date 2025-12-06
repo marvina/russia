@@ -1,4 +1,8 @@
+/* ==========================================================================
+   Variables & Configuration
+   ========================================================================== */
 :root {
+    /* Colors */
     --bg-color: #FFFFFF;
     --text-primary: #414141;
     --text-secondary: #8A8A8A;
@@ -7,78 +11,98 @@
     --accent-orange: #E68012;
     --divider-color: #E5E5E5;
 
+    /* Typography */
     --font-serif: 'Noto Serif SC', serif;
     --font-sans: 'Noto Sans SC', sans-serif;
-    --font-display: 'Metal', 'Noto Sans Serif SC',serif; /* Fallback chain */
+    --font-display: 'Metal', 'Noto Sans Serif SC', serif;
 
+    /* Layout */
+    --header-height: 120px;
     --container-width: 100%;
-    --container-padding: 88px; /* Based on DSL margins roughly */
+    --max-width: 100%;
+    --container-padding: 88px;
+    
+    /* Z-Index Layers */
+    --z-header: 100;
+    --z-menu: 99;
+    --z-overlay: 10;
+    --z-content: 1;
+
+    /* Typography Scale (Mobile First) */
+    --text-xs: 12px; 
+    --text-sm: 14px; 
+    --text-base: 16px; 
+    --text-lg: 18px; 
+    --text-xl: 24px; 
+    --text-2xl: 32px; 
+    --text-3xl: 48px; 
+    --text-4xl: 64px; 
 }
 
-/* Unified 12-Column Grid System */
-.main-grid {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    column-gap: 24px;
-    width: 100%;
-    max-width: 1440px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: var(--container-padding);
-    padding-right: var(--container-padding);
+/* Tablet Breakpoint (Min-width Logic for Typography) */
+@media (min-width: 1024px) {
+    :root {
+        --text-xs: 12px;
+        --text-sm: 14px;
+        --text-base: 16px;
+        --text-lg: 20px;
+        --text-xl: 28px;
+        --text-2xl: 36px;
+        --text-3xl: 56px;
+        --text-4xl: 72px;
+    }
 }
 
-/* Modifier for sections that need to bleed to the right edge (like Hero) */
-.main-grid--bleed-right {
-    padding-right: 0;
-    max-width: none; /* Allow expanding beyond 1440px on right if needed, or keep 1440 but no padding */
-}
-/* But Hero was max-width 1440px before I removed it? 
-   Actually I removed max-width from hero-section in previous turn.
-   So .main-grid--bleed-right should probably NOT enforce max-width or enforce it differently.
-   Let's keep it simple: overwrite padding.
-*/
-.main-grid--bleed-right {
-    padding-right: 0;
+/* Desktop Breakpoint (Min-width Logic for Typography) */
+@media (min-width: 1440px) {
+    :root {
+        --text-3xl: 64px;
+        --text-4xl: 96px;
+    }
 }
 
-.grid-container {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    column-gap: 24px;
-    max-width: 1440px;
-    margin: 0 auto;
-    padding: 0 var(--container-padding);
+/* Large Desktop / Full HD Breakpoint */
+@media (min-width: 1920px) {
+    :root {
+        --text-base: 18px;
+        --text-lg: 22px;
+        --text-xl: 32px;
+        --text-2xl: 42px;
+        --text-3xl: 80px;
+        --text-4xl: 112px;
+    }
 }
 
-/* Column span utilities */
-.col-span-1 { grid-column: span 1; }
-.col-span-2 { grid-column: span 2; }
-.col-span-3 { grid-column: span 3; }
-.col-span-4 { grid-column: span 4; }
-.col-span-5 { grid-column: span 5; }
-.col-span-6 { grid-column: span 6; }
-.col-span-7 { grid-column: span 7; }
-.col-span-8 { grid-column: span 8; }
-.col-span-9 { grid-column: span 9; }
-.col-span-10 { grid-column: span 10; }
-.col-span-11 { grid-column: span 11; }
-.col-span-12 { grid-column: span 12; }
+/* 4K / Ultra-Large Breakpoint */
+@media (min-width: 2560px) {
+    :root {
+        --text-base: 24px;
+        --text-lg: 32px;
+        --text-xl: 48px;
+        --text-2xl: 64px;
+        --text-3xl: 112px;
+        --text-4xl: 160px;
+    }
+}
 
-/* Column start utilities */
-.col-start-1 { grid-column-start: 1; }
-.col-start-2 { grid-column-start: 2; }
-.col-start-3 { grid-column-start: 3; }
-.col-start-4 { grid-column-start: 4; }
-.col-start-5 { grid-column-start: 5; }
-.col-start-6 { grid-column-start: 6; }
-.col-start-7 { grid-column-start: 7; }
-.col-start-8 { grid-column-start: 8; }
-.col-start-9 { grid-column-start: 9; }
-.col-start-10 { grid-column-start: 10; }
-.col-start-11 { grid-column-start: 11; }
-.col-start-12 { grid-column-start: 12; }
+/* Tablet Breakpoint (Layout - Max-width Logic) */
+@media (max-width: 1024px) {
+    :root {
+        --container-padding: 40px;
+    }
+}
 
+/* Mobile Breakpoint */
+@media (max-width: 768px) {
+    :root {
+        --header-height: 80px;
+        --container-padding: 24px;
+    }
+}
+
+/* ==========================================================================
+   Reset & Global Styles
+   ========================================================================== */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -94,110 +118,124 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-/* Header */
-.site-header {
-    min-height: 120px;
-    align-items: center;
-    position: relative;
-    z-index: 100;
-    background: #fff;
-    display: flex;
-    justify-content: space-between;
-    padding: 0 var(--container-padding); /* Ensure padding is applied */
-    width: 100%; /* Ensure it takes full width */
-    box-sizing: border-box; /* Include padding in width */
-    
-}
-
-.site-header .logo-container {
-    /* grid-column: 1 / 10; Removed grid positioning */
-    display: flex;
-    align-items: flex-start;
-}
-
-.site-header .primary-menu {
-    /* grid-column: 10 / 13; Removed grid positioning */
-    /* justify-self: end; Removed grid positioning */
-}
-
-/* Hero Section */
-
-/* Footer */
-.site-footer {
-    background-color: #F3F3F3; /* DSL paint_0:156 */
-    height: 480px; /* DSL footer height */
-    position: relative;
-    margin-top: 600px;
+/* ==========================================================================
+   Layout Utilities (Grid & Flex)
+   ========================================================================== */
+/* Unified 12-Column Grid System */
+.main-grid,
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 24px;
     width: 100%;
     margin-left: auto;
     margin-right: auto;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
 }
 
-/* Wrapper for full width background if needed, but here body is white. 
-   If footer bg should stretch full width, we need a different structure.
-   Assuming 1440px design is the "viewport" width or container width.
-   If viewport > 1440, usually we center the 1440 content.
-   But footer bg usually spans full width. 
-   I'll make .site-footer full width but content constrained?
-   DSL says footer layer is 1440 wide. 
-   I will set max-width 1440 for the footer box itself if it's part of the flow.
-*/
-
-.footer-logo {
-    position: absolute;
-    /* DSL: logo group x:1014, y:149 */
-    top: 64px;
-    left: 1014px;
-    width: 320px;
-    height: 62px;
-    display: block;
-    opacity: 1; /* DSL didn't say opacity, my prev css said 0.8 */
+.main-grid--bleed-right {
+    padding-right: 0;
 }
-.footer-logo img {
+
+/* Column Span Utilities */
+.col-span-1 { grid-column: span 1; }
+.col-span-2 { grid-column: span 2; }
+.col-span-3 { grid-column: span 3; }
+.col-span-4 { grid-column: span 4; }
+.col-span-5 { grid-column: span 5; }
+.col-span-6 { grid-column: span 6; }
+.col-span-7 { grid-column: span 7; }
+.col-span-8 { grid-column: span 8; }
+.col-span-9 { grid-column: span 9; }
+.col-span-10 { grid-column: span 10; }
+.col-span-11 { grid-column: span 11; }
+.col-span-12 { grid-column: span 12; }
+
+/* Column Start Utilities */
+.col-start-1 { grid-column-start: 1; }
+.col-start-2 { grid-column-start: 2; }
+.col-start-3 { grid-column-start: 3; }
+.col-start-4 { grid-column-start: 4; }
+.col-start-5 { grid-column-start: 5; }
+.col-start-6 { grid-column-start: 6; }
+.col-start-7 { grid-column-start: 7; }
+.col-start-8 { grid-column-start: 8; }
+.col-start-9 { grid-column-start: 9; }
+.col-start-10 { grid-column-start: 10; }
+.col-start-11 { grid-column-start: 11; }
+.col-start-12 { grid-column-start: 12; }
+
+/* Spacing Utilities */
+.mt-large {
+    margin-top: 60px;
+}
+
+.relative {
+    position: relative;
+}
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+.site-header {
+    min-height: 120px;
+    padding-top: 20px;
+
+
+
+    position: relative;
+    z-index: var(--z-header);
+    background: #fff;
     width: 100%;
-    height: 100%;
-}
-
-/* Responsive Adjustments for Footer */
-@media (max-width: 1024px) {
-    .site-footer {
-        height: auto;
-        padding: 60px 0;
-    }
-    .footer-logo {
-        position: static;
-        margin: 0 auto;
-        transform: none;
-    }
 }
 
 .logo-container {
-    padding-top: 16px;
     display: flex;
     align-items: flex-start;
-    gap: 40px;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 16px;
 }
 
 .header-logo-left { width: 74px; height: 74px; }
 .header-logo-right { width: 69px; height: 72px; }
 
 .header-text {
-    display: flex;
+    grid-column: 2 / span 10;
     flex-direction: column;
     justify-content: center;
     gap: 4px;
-    width: 576px;
 }
 
 .header-text p {
-    font-size: 32px;
-    color: #8A8A8A;
+    font-size: var(--text-xl);
+    color: var(--text-secondary);
     line-height: 1.26;
     font-weight: 300;
 }
 
-.nav-toggle {
+/* Navigation */
+.primary-menu ul {
     display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.primary-menu a {
+    font-size: var(--text-base);
+    font-weight: 400;
+    color: var(--text-primary);
+    transition: color 0.2s;
+    text-decoration: none;
+}
+
+.primary-menu a:hover {
+    color: var(--accent-orange);
+}
+
+.nav-toggle {
+    display: none; /* Hidden on desktop */
     flex-direction: column;
     justify-content: space-between;
     width: 64px;
@@ -214,135 +252,201 @@ body {
     background-color: var(--text-primary);
 }
 
-/* Menu Desktop */
-.primary-menu ul {
-    display: flex;
-    list-style: none;
-    gap: 40px;
+/* Header Responsive */
+@media (max-width: 768px) {
+    .site-header {
+        height: auto;
+        min-height: 80px;
+        padding: 10px var(--container-padding);
+    }
+    
+    .header-logo-left, .header-logo-right {
+        height: 50px;
+        width: auto;
+    }
+    
+    .header-text {
+        display: none;
+    }
+    
+    .nav-toggle {
+        display: flex;
+    }
+    
+    .primary-menu {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: white;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        z-index: var(--z-menu);
+    }
+    
+    .primary-menu.open {
+        display: block;
+    }
+    
+    .primary-menu ul {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
 }
 
-.primary-menu a {
-    font-size: 16px;
-    font-weight: 400;
-    color: var(--text-primary);
-    transition: color 0.2s;
-}
-
-.primary-menu a:hover {
-    color: var(--accent-orange);
-}
-
-
-/* Hero Section */
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
 .hero-section {
     position: relative;
-    height: 100vh; /* Full viewport height */
-    height: calc(100vh - 120px); /* Subtract header height for better mobile experience */
-    min-height: 500px; /* Minimum height for very small screens */
-    min-height: -webkit-fill-available; /* iOS Safari support */
-    align-items: center; /* Vertical centering */
-    margin: 0; /* Remove margins for full screen */
-    padding-top: 10dvh;
+    height: calc(100vh - var(--header-height));
+    min-height: 500px;
+    align-items: center;
+    margin: 0;
+    padding-top: 0;
+    overflow: hidden;
+    display: grid;
+    /* 恢复标准的左右 padding，确保 grid lines 与其他 section 完全一致 */
+    width: 100%;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 24px;
 }
 
+.hero-image-wrapper {
+    grid-column: 4 / 13;
+    grid-row: 1 / 2;
+    position: relative;
+    height: 100%;
+    z-index: 1;
+    /* Force extend to right edge */
+    margin-right: calc(-1 * var(--container-padding));
+    width: calc(100% + var(--container-padding));
+}
+
+/* 不再需要宽度 + 负 margin 的 hack */
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom center;
+}
+
+/* 文字：完全按 12 栏排，和其它 section 一致，只是叠在图片上 */
 .hero-content {
-    grid-column: 1 / 10; /* Span 2 columns (1,2) - narrow content area */
-    z-index: 10;
-    position: absolute;
-    right: var(--container-padding);
-    top: 50%;
-    transform: translateY(-50%);
+    grid-column: 2 / 9;           /* 文字区域在第 2–8 栏，可按视觉再微调 */
+    grid-row: 1 / 2;              /* 和图片同一行，才会叠加 */
+    position: relative;           /* 不再 absolute */
+    z-index: 2;                   /* 盖在图片之上 */
+    max-width: 800px;
 }
 
 .hero-title {
     font-family: var(--font-display);
-    font-size: 96px; /* From DSL */
+    font-size: var(--text-4xl);
     line-height: 1;
     color: var(--accent-orange);
     font-weight: 400;
     margin-bottom: 40px;
 }
 
-
-
-
-
 .hero-arrow {
     margin-top: 40px;
     margin-left: 20px;
 }
 
-.hero-image-wrapper {
-    position: relative;
-    grid-column: 3 / 13; /* Span from column 3 to right edge (11 columns total) */
-    height: 100%; /* Full height of parent */
-    overflow: hidden;
+/* 大屏可微调文字列宽 */
+@media (min-width: 1440px) {
+    .hero-content {
+        grid-column: 2 / 8;
+        top: -120px;
+        
+    }
+    .hero-section{padding-top: 120px;}
 }
 
-.hero-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
+/* ==========================================================================
+   Hero Responsive
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .hero-section {
+        height: auto;
+        min-height: 0;
+        padding-top: 80px;
+        row-gap: 30px;
+    }
+
+    .hero-content {
+        grid-column: 1 / 13;
+        grid-row: 1;
+        text-align: center;
+        max-width: none;
+    }
+
+    .hero-arrow {
+        margin-left: 0;
+    }
+
+    .hero-image-wrapper {
+        grid-column: 1 / 13;
+        grid-row: 2;
+        height: 360px;
+    }
 }
 
+@media (max-width: 768px) {
+    .hero-section {
+        padding-top: 40px;
+        row-gap: 24px;
+    }
 
-/* Info Sections */
-.info-section {
-    margin-bottom: 300px;
-    margin-top: 300px;
-    width: 100%;
-    max-width: var(--container-width);
-    margin-left: auto;
-    margin-right: auto;
+    .hero-image-wrapper {
+        height: 300px;
+    }
 }
 
-/* Grid-based Schools Section */
+/* ==========================================================================
+   Schools / Info Section
+   ========================================================================== */
 .schools-section {
     margin: 300px auto;
     width: 100%;
-    max-width: var(--container-width);
-    padding: 0 var(--container-padding);
+    max-width: 100%;
+    /* Removed padding: 0 var(--container-padding); to avoid double padding. 
+       The inner .schools-row.main-grid handles the container padding. */
+    padding: 0; 
 }
 
 .schools-row {
-    margin-bottom: 160px; /* Gap between school rows */
+    margin-bottom: 160px;
     position: relative;
     align-items: start;
+    /* .main-grid class provides:
+       - display: grid
+       - grid-template-columns: repeat(12, 1fr)
+       - column-gap: 24px
+       - padding-left/right: var(--container-padding)
+    */
 }
 
 .schools-row:last-child {
     margin-bottom: 0;
 }
 
-/* SDADA Layout */
+/* Text Layouts */
 .sdada-text {
-    grid-column: 2 / 7; /* Span 5 columns (2,3,4,5,6) - unified with other sections */
+    grid-column: 2 / 7;
     text-align: right;
     display: flex;
     flex-direction: column;
     align-items: flex-end;
     padding-top: 60px;
 }
-.sdada-text .details{
-    padding-top: 24px;
-}
-
-.sdada-image-wrapper {
-    grid-column: 7 / 12; /* Span 5 columns (7,8,9,10,11) */
-    position: relative;
-    aspect-ratio: 1 / 1;
-}
-
-/* SPbSUITD Layout */
-.spbsuitd-image-wrapper {
-    grid-column: 2 / 7; /* Span 5 columns (2,3,4,5,6) - unified with other sections */
-    position: relative;
-    aspect-ratio: 1 / 1;
-}
 
 .spbsuitd-text {
-    grid-column: 7 / 12; /* Span 5 columns (7,8,9,10,11) - unified with other sections */
+    grid-column: 7 / 12;
     text-align: left;
     display: flex;
     flex-direction: column;
@@ -350,32 +454,20 @@ body {
     padding-top: 40px;
 }
 
-/* En-Name Styling & Positioning */
-.en-name-tag {
-    position: absolute;
-    z-index: 10;
-    background: #FFFFFF;
-    padding: 8px 16px;
-    letter-spacing: 0.13em;
-    font-family: var(--font-display);
-    font-size: 18px;
-    color: var(--accent-orange);
-    white-space: nowrap;
+/* Image Layouts */
+.sdada-image-wrapper {
+    grid-column: 7 / 12;
+    position: relative;
+    aspect-ratio: 1 / 1;
 }
 
-.sdada-image-wrapper .en-name-tag {
-    right: -160px; /* Overlap right edge */
-    bottom: 80px;
-    text-align: right;
+.spbsuitd-image-wrapper {
+    grid-column: 2 / 7;
+    position: relative;
+    aspect-ratio: 1 / 1;
 }
 
-.spbsuitd-image-wrapper .en-name-tag {
-    left: -180px; /* Overlap left edge */
-    bottom: 80px;
-    text-align: left;
-}
-
-/* School Logo Styling */
+/* Logos */
 .school-logo {
     width: 237px;
     height: 52px;
@@ -392,177 +484,194 @@ body {
     mask-image: url('assets/images/logo-suad.svg');
 }
 
-/* Legacy Info Section Styles (for compatibility) */
-.info-section .container {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 60px;
-}
-
-.info-section.reverse .container {
-    flex-direction: row-reverse;
-}
-
-.section-sdada .container {
-    flex-direction: row;
-    position: relative;
-}
-
-.section-sdada .info-text {
-    text-align: right;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-}
-
-.section-sdada .suad-logo {
-    width: 237px;
-    height: 52px;
-    background-color: var(--accent-orange);
-    -webkit-mask-image: url('assets/images/logo-suad.svg');
-    mask-image: url('assets/images/logo-suad.svg');
-    -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
-    -webkit-mask-size: contain;
-    mask-size: contain;
-    margin-bottom: 30px;
-}
-
-.section-sdada .info-image {
-    aspect-ratio: 1 / 1;
-    margin-right: 190px; /* ~2 columns */
-}
-
-.info-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.info-text {
-    flex: 1;
-    padding-top: 40px;
-    position: relative;
-}
-
-.info-image {
-    width: 560px; /* Approx */
-    flex-shrink: 0;
-}
-
-.section-sdada .en-name {
-    position: absolute;
-    z-index: 3;
-    right: 40px;
-    bottom: 80px;
-    background: #FFFFFF;
-    padding: 8px 16px;
-    letter-spacing: 0.13em;
-    font-family: var(--font-display);
-    font-size: 18px;
-    color: var(--accent-orange);
-}
-
-.section-spbsuitd .container {
-    flex-direction: row;
-    position: relative;
-}
-
-.section-spbsuitd .info-text {
-    text-align: left;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.section-spbsuitd .info-image {
-    aspect-ratio: 1 / 1;
-    margin-left: 190px; /* Mirroring the 2 column gap */
-    margin-right: 0;
-}
-
-.section-spbsuitd .en-name {
-    position: absolute;
-    z-index: 3;
-    left: 40px;
-    bottom: 80px;
-    background: #FFFFFF;
-    padding: 8px 16px;
-    letter-spacing: 0.13em;
-    font-family: var(--font-display);
-    font-size: 18px;
-    color: var(--accent-orange);
-}
-
+/* Typography Details */
 .details p {
-    font-size: 20px;
+    font-size: var(--text-lg);
     color: var(--text-secondary);
     margin-bottom: 12px;
     font-weight: 300;
 }
 
 .details .highlight {
-    font-size: 24px;
+    font-size: var(--text-lg);
     color: var(--text-primary);
     font-weight: 400;
     margin-top: 20px;
     margin-bottom: 8px;
 }
 
-.decorative-text {
+.decorative-text, .decorative-text-ru {
     font-family: var(--font-display);
-    font-size: 36px;
-    line-height: 1.2;
-    color: var(--accent-orange);
-    font-style: italic;
-}
-.decorative-text-ru {
-    font-family: var(--font-display);
-    font-size: 24px;
     line-height: 1.2;
     color: var(--accent-orange);
     font-style: italic;
 }
 
+.decorative-text { font-size: var(--text-2xl); }
+.decorative-text-ru { font-size: var(--text-xl); }
+
 .ru-title {
-    font-size: 20px;
+    font-size: var(--text-lg);
     font-weight: 700;
-    color: var(--text-secondary);
+    color: var(--primary-blue);
     margin-bottom: 8px;
     text-transform: uppercase;
 }
 
 .ru-subtitle, .cn-subtitle {
-    font-size: 14px;
-    color: var(--text-secondary);
+    font-size: var(--text-lg);
+    color: var(--primary-blue);
     margin-bottom: 4px;
+
 }
 
-.mt-large {
-    margin-top: 60px;
+/* En-Name Tag */
+.en-name-tag {
+    position: absolute;
+    z-index: var(--z-overlay);
+    background: #FFFFFF;
+    padding: 8px 16px;
+    letter-spacing: 0.13em;
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    color: var(--accent-orange);
+    white-space: nowrap;
 }
 
-/* Academic Lectures */
+.sdada-image-wrapper .en-name-tag {
+    right: -160px;
+    bottom: 80px;
+    text-align: right;
+}
+
+.spbsuitd-image-wrapper .en-name-tag {
+    left: -180px;
+    bottom: 80px;
+    text-align: left;
+}
+
+/* Image Slider */
+.image-slider {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    z-index: var(--z-content);
+}
+
+.slider-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slider-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.slider-controls {
+    position: absolute;
+    bottom: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: var(--z-overlay);
+}
+
+.sdada-image-wrapper .slider-controls { left: 20px; }
+.spbsuitd-image-wrapper .slider-controls { right: 20px; }
+
+.slider-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+}
+
+.slider-btn:hover {
+    background: var(--accent-orange);
+    color: white;
+}
+
+/* Schools Responsive */
+
+@media (min-width: 1920px) {
+    .sdada-text img{
+        width: 400px;
+    }
+    .sdada-image-wrapper .en-name-tag {
+    bottom: 120px;
+    text-align: left;
+}
+    .spbsuitd-image-wrapper .en-name-tag {
+    bottom: 120px;
+}
+    
+}
+
+
+@media (max-width: 1024px) {
+    .schools-row {
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+        margin-bottom: 80px;
+    }
+    
+    .sdada-text,
+    .spbsuitd-text {
+        grid-column: 1 / -1;
+        text-align: center;
+        align-items: center;
+        padding-top: 0;
+    }
+    
+    .sdada-image-wrapper,
+    .spbsuitd-image-wrapper {
+        grid-column: 1 / -1;
+        max-width: 560px;
+        margin: 0 auto;
+    }
+    
+    .en-name-tag {
+        position: relative;
+        margin-top: 20px;
+        text-align: center;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+    }
+}
+
+/* ==========================================================================
+   Academic Lectures Section
+   ========================================================================== */
 .academic-lectures {
     margin-bottom: 300px;
     position: relative;
     width: 100%;
-    max-width: var(--container-width);
+    max-width: 100%;
     margin-left: auto;
     margin-right: auto;
     margin-top: 300px;
 }
 
-.relative {
-    position: relative;
-}
-
 .section-bg-title {
     font-family: var(--font-serif);
-    font-size: 128px; /* From DSL */
-    font-weight: 100; /* ExtraLight */
-    color: #EFEFEF; /* Very light grey */
+    font-size: var(--text-4xl);
+    font-weight: 100;
+    color: #EFEFEF;
     position: absolute;
     top: -80px;
     left: var(--container-padding);
@@ -582,56 +691,96 @@ body {
     width: 100%;
     overflow: hidden;
     padding-left: var(--container-padding);
-    /* Allow content to bleed to right edge initially, but wrapper constrains it.
-       Actually, we want the carousel to start at left padding but overflow right?
-       Or just full width carousel with padding inside?
-       Let's make wrapper full width and handle padding in track or positioning.
-    */
 }
-
-/* Override main-grid constraint for this section if needed, 
-   but academic-lectures section has max-width. 
-   For a true full-width carousel, we might need to break out of container.
-   However, design usually aligns left with grid. 
-   Let's keep it inside container but allow scroll.
-*/
 
 .lectures-carousel {
     overflow: hidden;
     width: 100%;
-    margin-left: 48px;
-    /* Add mask to fade out right side? Optional */
+    /* Align with grid: start after some offset if needed, or just full width */
+    /* margin-left: 48px; Removed hardcoded margin */
 }
 
 .lectures-track {
     display: flex;
-    gap: 48px;
+    gap: 32px; /* Match grid gap */
     transition: transform 0.3s ease-in-out;
-    width: max-content; /* Ensure track fits all items */
-    align-items: flex-start; /* Align items to top to allow margin-top stagger */
-    padding-bottom: 60px; /* Space for staggered items */
+    width: max-content;
+    align-items: flex-start;
+    padding-bottom: 60px;
 }
 
-.lectures-track .lecture-card {
-    /* Fixed width for carousel items */
-    width: 300px; /* Adjust based on design */
+.lecture-card {
+    /* Calculate width based on 12-column grid logic */
+    /* (100vw - 2 * padding - 11 * gap) / 12 = 1 col width */
+    /* Let's approximate using calc for 3 columns: */
+    /* width: calc((100vw - (2 * var(--container-padding)) - (11 * 24px)) / 12 * 3 + (2 * 24px)); */
+    /* Simplified: 3 columns width */
+    width: calc((100vw - (2 * var(--container-padding)) - (11 * 24px)) / 12 * 3 + 48px);
     flex-shrink: 0;
-    grid-column: auto; /* Reset grid prop */
-    margin-top: 0; /* Default no margin */
     transition: transform 0.3s;
 }
 
-/* Stagger effect: Even items push down */
+/* Stagger effect */
 .lectures-track .lecture-card:nth-child(even) {
     margin-top: 60px;
+}
+
+.card-image {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    position: relative;
+    background-color: #F3F3F3;
+    overflow: hidden;
+    margin-bottom: 24px;
+    transform-origin: center;
+}
+
+.card-image img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card-image .tag {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: var(--text-xs);
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
+.card-image:hover .tag {
+    background: rgba(0, 0, 0, 0.9);
+    transform: translateY(-2px);
+}
+
+.lecture-card:hover .card-image img {
+    transform: scale(1.05);
+}
+
+.card-content h3 {
+    font-size: var(--text-lg);
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--text-primary);
+    margin-top: 16px;
 }
 
 .lectures-controls {
     display: flex;
     gap: 16px;
     margin-top: 40px;
-    justify-content: flex-end; /* Right align controls */
-    padding-right: var(--container-padding); /* Align with right edge of container */
+    justify-content: flex-end;
+    padding-right: var(--container-padding);
 }
 
 .carousel-btn {
@@ -659,217 +808,140 @@ body {
     cursor: not-allowed;
 }
 
+/* Lectures Responsive */
+@media (min-width: 1920px) {
+    .academic-lectures{
+        margin-top: 500px;
+        margin-bottom: 500px;
+    }
+
+    .lectures-track {
+        gap: 48px;
+        padding-left: 88px;
+    }
+    .section-bg-title {
+        top: -120px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .section-bg-title {
+        top: -50px;
+    }
+}
+
 @media (max-width: 768px) {
     .lectures-track .lecture-card {
-        width: 280px; /* Smaller cards on mobile */
+        width: 280px;
     }
     
-    /* Keep stagger on mobile or remove? Usually remove for simple swipe.
-       User asked to "Maintain staggered layout". 
-       But on mobile screen usually space is tight.
-       Let's keep it but reduce offset.
-    */
     .lectures-track .lecture-card:nth-child(even) {
         margin-top: 30px;
     }
     
     .lectures-controls {
-        justify-content: center; /* Center controls on mobile */
+        justify-content: center;
         padding-right: 0;
+    }
+    
+    .section-bg-title {
+        position: static;
+        color: var(--text-light);
+        margin-bottom: 30px;
     }
 }
 
-.card-image {
-    width: 100%;
-    aspect-ratio: 2 / 3; /* Changed from 16:9 to vertical poster ratio */
-    position: relative; /* For proper aspect ratio fallback and overlay positioning */
-    background-color: #F3F3F3;
-    overflow: hidden;
-    margin-bottom: 24px;
-}
-
-/* Fallback for browsers that don't support aspect-ratio */
-.card-image::before {
-    content: '';
-    display: block;
-    padding-top: 150%;
-}
-
-.card-image img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
-}
-
-.card-image.ratio-3-4 {
-    aspect-ratio: 3 / 4;
-}
-
-.card-image.ratio-3-4::before {
-    padding-top: 133.333%;
-}
-
-/* Overlay tag positioning */
-.card-image .tag {
-    position: absolute;
-    bottom: 16px; /* Position at bottom of image */
-    left: 16px; /* Position from left edge */
-    background: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
-    color: white; /* White text for contrast */
-    padding: 8px 12px;
-    border-radius: 4px;
-    font-size: 12px;
-    z-index: 2; /* Ensure tag appears above image */
-    transition: all 0.3s ease;
-}
-
-/* Tag hover effect */
-.card-image:hover .tag {
-    background: rgba(0, 0, 0, 0.9); /* Darker background on hover */
-    transform: translateY(-2px); /* Slight upward movement */
-}
-
-.lecture-card:hover .card-image img {
-    transform: scale(1.05);
-}
-
-/* Ensure the aspect ratio container works with hover effects */
-.card-image {
-    transform-origin: center;
-}
-
-.card-content .tag {
-    font-size: 12px;
-    color: var(--text-secondary);
-    display: block;
-    margin-bottom: 8px;
-}
-
-.card-content h3 {
-    font-size: 20px;
-    font-weight: 400;
-    line-height: 1.4;
-    color: var(--text-primary);
-    margin-top: 16px; /* Add spacing since tag is no longer here */
-}
-
-
-/* Core Courses */
-.section-bg-title {
-  letter-spacing: 0.13em;
-}
-
-.core-courses .section-bg-title {
-  left: calc(var(--container-padding) + 685px);
-}
-
-.courses-image img {
-  aspect-ratio: 575 / 428;
-  object-fit: cover;
-}
-
-.courses-list {
-  max-width: 814px;
-}
-
-@media (max-width: 1024px) {
-  .core-courses .section-bg-title {
-    left: var(--container-padding);
-  }
-}
+/* ==========================================================================
+   Core Courses Section
+   ========================================================================== */
 .core-courses {
     margin-bottom: 160px;
     width: 100%;
-    max-width: var(--container-width);
+    max-width: 100%;
     margin-left: auto;
     margin-right: auto;
+    /* Added padding-left/right via .main-grid on .courses-layout */
+}
+
+.core-courses .section-bg-title {
+    /* Adjusted left position: container padding + (grid gap + col width) offset if needed */
+    /* Previously: left: calc(var(--container-padding) + 685px); */
+    /* Now relying on relative positioning or specific grid alignment if inside grid */
+    /* left: calc(var(--container-padding) + 685px); */
+    left: auto; /* Reset left calculation */
+    grid-column: 8 / 13; /* Align with the image columns */
+    justify-self: start; /* Align to the start of column 8 */
+    letter-spacing: 0.13em;
+    top: -80px; /* Maintain vertical offset */
 }
 
 .courses-layout {
     margin-top: 120px;
     position: relative;
     z-index: 1;
-    display: flex; /* Use flex instead of grid for overlap control */
-    justify-content: space-between;
-    align-items: center;
+    /* Inherits .main-grid properties: display: grid, padding-left/right: var(--container-padding) */
+    align-items: flex-start;
 }
 
-/* Adjust courses list to be roughly 7 columns wide based on design */
 .courses-list {
-    width: 60%; /* Approx 7/12 cols */
+    /* Replaced width: 60% with grid-column */
+    grid-column: 2 / 10; /* Spans 7 columns */
     display: flex;
     flex-direction: column;
     position: relative;
-    z-index: 10; /* Ensure list is above image */
-
-
+    z-index: 2; /* Reduced z-index to sit behind image if needed, or just lower than image */
+    /* max-width: 814px; Removed max-width constraint to follow grid */
 }
 
 .courses-image {
+    /* Replaced width: 50% and right: 0 with grid-column */
+    grid-column: 7 / 13; /* Spans 5 columns */
     position: absolute;
-    right: 0;
-    top: 0; /* Will be adjusted by JS to align with 2nd item, fallback to top */
-    /* transform: translateY(-50%); Removed centering */
-    width: 50%; /* Approx 6/12 cols */
-    height: 400px; /* Fixed height from previous CSS */
-    z-index: 2; /* Above list */
-    box-shadow: -20px 20px 60px rgba(0,0,0,0.1); /* Optional shadow for depth */
-    pointer-events: auto; /* Allow interaction with image for hover effect */
-    transition: top 0.3s ease; /* Smooth movement if resized */
-}
-
-.course-item:focus-visible {
-    outline: 2px solid var(--accent-orange);
-    outline-offset: -2px;
-    background-color: rgba(230, 128, 18, 0.05);
+    /* right: 0; Removed */
+    top: 0;
+    width: 100%; /* Width is now 100% of the grid cell (5 cols) */
+    /* height: 400px; Removed fixed height */
+    aspect-ratio: 16/ 9; /* Set aspect ratio to 4:3 */
+    z-index: 10; /* Increased z-index to be on top */
+    box-shadow: -20px 20px 60px rgba(0,0,0,0.1);
+    pointer-events: auto;
+    transition: top 0.3s ease;
 }
 
 .courses-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: opacity 0.4s ease-in-out; /* Smooth transition 300-500ms */
+    /* aspect-ratio: 575 / 428; Removed specific aspect ratio */
+    transition: opacity 0.4s ease-in-out;
     position: absolute;
     top: 0;
     left: 0;
     opacity: 0;
 }
 
-.courses-image img.active {
-    opacity: 1;
-}
-
-/* Fallback if no JS or initial state */
-.courses-image img:first-child {
-    opacity: 1;
-}
-.courses-image img:first-child.hidden {
-    opacity: 0;
-}
+.courses-image img.active { opacity: 1; }
+.courses-image img:first-child { opacity: 1; }
+.courses-image img:first-child.hidden { opacity: 0; }
 
 .course-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 32px 0; /* Increased padding for better touch targets and visual spacing */
+    padding: 32px 0;
     border-bottom: 1px solid var(--divider-color);
     cursor: pointer;
     transition: all 0.3s;
     position: relative;
-    z-index: 3; /* Ensure hover works even if image overlaps slightly, but image has z-index 2 */
+    z-index: 3;
 }
-/* If image (z:2) overlaps list (z:1), and course item needs to be clickable, course item needs z:3 */
 
 .course-item:first-child {
     border-top: 1px solid var(--divider-color);
 }
 
 .course-item h3 {
-    font-size: 24px; /* Larger font size */
+    font-size: var(--text-xl);
     font-weight: 400;
     color: var(--text-secondary);
     transition: color 0.3s;
@@ -893,265 +965,89 @@ body {
 
 .view-all {
     margin-top: 40px;
-    font-size: 16px;
+    font-size: var(--text-base);
     color: var(--text-primary);
     display: inline-flex;
     align-items: center;
     gap: 8px;
 }
 
-.courses-image {
-    height: 400px;
+/* Courses Responsive */
+@media (min-width: 1920px) {
+    .core-courses .section-bg-title {
+        top: -120px;
+    }
 }
-
-.courses-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+@media (min-width: 1440) {
+    .core-courses .section-bg-title {
+        grid-column: 9 / 13;
+        top: -80px;
+    }
 }
-
-/* Footer removed from bottom */
-/* Responsive Breakpoints */
-
 @media (max-width: 1024px) {
-    :root {
-        --container-padding: 40px;
-    }
-    
-    .hero-section {
-        grid-template-columns: repeat(12, 1fr); /* Maintain 12-column grid */
-        height: 80vh; /* Slightly shorter on tablet */
-        row-gap: 30px; /* Add gap between grid items */
-    }
-    
-    .hero-content {
-        grid-column: 1 / 4; /* Span 3 columns on tablet (narrower content) */
-        padding: 0 var(--container-padding);
-    }
-    
-    .hero-image-wrapper {
-        grid-column: 4 / 13; /* Span from column 4 to right edge on tablet (9 columns) */
-        height: 100%; /* Full height */
-    }
-    
-    .hero-title {
-        font-size: 64px;
-    }
-    
-    .section-bg-title {
-        font-size: 80px;
-        top: -50px;
+    .core-courses .section-bg-title {
+        left: var(--container-padding);
     }
     
     .courses-layout {
-        grid-template-columns: 1fr;
+        flex-direction: column;
     }
     
     .courses-image {
-        display: none; /* Simplify for tablet */
-    }
-}
-
-@media (max-width: 1024px) and (min-width: 769px) {
-
-}
-
-@media (max-width: 768px) {
-    :root {
-        --container-padding: 24px;
+        display: none; /* Simplify for tablet/mobile */
     }
     
-    .site-header {
-        height: auto;
-        min-height: 80px;
-        padding: 10px var(--container-padding);
-        display: flex;
-    }
-    
-    .header-logo {
-        height: 50px;
-    }
-    
-    .header-text {
-        display: none; /* Hide text logo on mobile to save space */
-    }
-    
-    .nav-toggle {
-        display: flex;
-    }
-    
-    .primary-menu {
-        display: none;
-        position: absolute;
-        top: 80px; /* Updated from 70px to match new header height */
-        left: 0;
-        width: 100%;
-        background: white;
-        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        z-index: 99;
-    }
-    
-    .primary-menu.open {
-        display: block;
-    }
-    
-    .primary-menu ul {
-        flex-direction: column;
-        gap: 20px;
-    }
-    
-    .hero-section {
-        grid-template-columns: repeat(12, 1fr); /* Maintain 12-column grid */
-        height: 100vh; /* Maintain full viewport height */
-        margin-top: 30px;
-        row-gap: 40px; /* Add gap between grid items */
-    }
-    
-    .hero-content {
-        grid-column: 1 / 13; /* Full width on mobile (span all 12 columns) */
-        padding: 0 var(--container-padding);
-        text-align: center; /* Center content on mobile */
-        position: static;
-        transform: none;
-        right: auto;
-        top: auto;
-    }
-    
-    .hero-image-wrapper {
-        grid-column: 1 / 13; /* Full width on mobile (span all 12 columns) */
-        height: 400px; /* Fixed height for mobile */
-        margin-top: 0; /* Remove margin, use grid gap instead */
-        min-height: 300px; /* Minimum height for mobile */
-    }
-    
-    .info-section .container {
-        flex-direction: column;
-        gap: 40px;
-    }
-    
-    .info-image {
+    .courses-list {
         width: 100%;
     }
-    
-
-    
-    /* Ensure proper spacing on mobile */
-    .card-image {
-        margin-bottom: 20px;
-    }
-    
-    .section-bg-title {
-        font-size: 48px;
-        position: static;
-        color: var(--text-light);
-        margin-bottom: 30px;
-    }
 }
 
-/* Image Slider Styles */
-.image-slider {
-    width: 100%;
-    height: 100%;
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+    background-color: #F3F3F3;
+    height: 480px;
     position: relative;
-    overflow: hidden;
-    border-radius: 4px; /* Optional: matches design language */
-}
-
-.slider-wrapper {
-    display: flex;
+    margin-top: 600px;
     width: 100%;
-    height: 100%;
-    transition: transform 0.5s ease-in-out;
+    margin-left: auto;
+    margin-right: auto;
+    /* Inherits display: grid from .main-grid */
+    align-items: start;
+    padding-top: 64px; /* Top padding for content inside footer */
 }
 
-.slider-wrapper img {
+.footer-logo {
+    /* Replaced absolute positioning with grid column */
+    grid-column: 10 / 13; /* Spans last 3 columns (10, 11, 12) */
+    width: 100%; /* Full width of grid area */
+    height: auto; /* Adjust height automatically */
+    display: block;
+    opacity: 1;
+    /* Remove absolute positioning props */
+    /* position: absolute; */
+    /* top: 64px; */
+    /* left: 1014px; */
+}
+
+.footer-logo img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    flex-shrink: 0;
+    height: auto; /* Maintain aspect ratio */
 }
 
-.slider-controls {
-    position: absolute;
-    bottom: 20px;
-    display: flex;
-    gap: 10px;
-    z-index: 10;
-}
-
-.sdada-image-wrapper .slider-controls{
-    left: 20px;
-}
-
-.spbsuitd-image-wrapper .slider-controls{
-    
-    right:20px;
-}
-
-.slider-btn {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.8);
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 24px;
-    color: #333;
-    transition: background 0.3s, color 0.3s;
-}
-
-.slider-btn:hover {
-    background: var(--accent-orange);
-    color: white;
-}
-.section-sdada .info-image {
-    position: relative;
-    overflow: visible;
-}
-.section-sdada .image-slider {
-    position: relative;
-    z-index: 1;
-}
-
-/* Responsive adjustments for grid layout */
+/* Footer Responsive */
 @media (max-width: 1024px) {
-    .schools-row {
-        grid-template-columns: 1fr;
-        row-gap: 40px;
-        margin-bottom: 80px;
+    .site-footer {
+        height: auto;
+        padding: 60px 0;
     }
     
-    .sdada-text,
-    .spbsuitd-text {
-        grid-column: 1 / -1;
-        text-align: center;
-        align-items: center;
-        padding-top: 0;
-    }
-    
-    .sdada-image-wrapper,
-    .spbsuitd-image-wrapper {
-        grid-column: 1 / -1;
-        max-width: 560px;
+    .footer-logo {
+        grid-column: 1 / -1; /* Full width on mobile */
+        position: static;
         margin: 0 auto;
-    }
-    
-    .en-name-tag {
-        position: relative;
-        margin-top: 20px;
-        text-align: center;
-        left: 0;
-        right: 0;
-        bottom: 0;
-    }
-    
-    .sdada-image-wrapper .en-name-tag,
-    .spbsuitd-image-wrapper .en-name-tag {
-        left: 0;
-        right: 0;
-        bottom: 0;
+        transform: none;
+        max-width: 200px; /* Limit logo size on mobile */
     }
 }
