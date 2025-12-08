@@ -995,6 +995,14 @@ main{
 
 @media (max-width: 1199px) {
     .section-bg-title { top: -50px; }
+.lecture-list .lecture-row:nth-child(odd) .lecture-info { grid-column: 2/ 7; }
+.lecture-list .lecture-row:nth-child(odd) .lecture-image { grid-column: 7 / 12; }
+.lecture-list .lecture-row:nth-child(even) .lecture-info { grid-column: 7 / 12; }
+.lecture-list .lecture-row:nth-child(even) .lecture-image { grid-column: 2 / 7; }
+.lecture-info{
+    padding-top: var(--spacing-xl);
+}
+
 }
 
 @media (max-width: 809px) {
@@ -1006,6 +1014,11 @@ main{
         color: var(--text-light);
         margin-bottom: 30px;
     }
+.lecture-list .lecture-row:nth-child(odd) .lecture-info { grid-column: 1/ 12; }
+.lecture-list .lecture-row:nth-child(odd) .lecture-image { grid-column: 1/ 12; }
+.lecture-list .lecture-row:nth-child(even) .lecture-info { grid-column: 1/ 12; }
+.lecture-list .lecture-row:nth-child(even) .lecture-image { grid-column: 1/ 12; }
+
 }
 
 /* --- Core Courses Section --- */
@@ -1409,7 +1422,6 @@ main{
    ========================================================================== */
 
 
-
 .page-title {
     font-family: var(--font-serif);
     font-size: var(--text-3xl);
@@ -1475,12 +1487,8 @@ main{
 
 /* Intro & Page Title Responsive */
 @media (max-width: 1199px) {
-    .page-title--bg {
-        font-size: 60px;
-        position: static;
-        margin-bottom: 20px;
-        grid-column: 1 / -1;
-        padding-left: var(--container-padding);
+    .page-title {
+        grid-column: 2 / 12;
     }
     
     .intro-image-wrapper {
@@ -1499,8 +1507,7 @@ main{
     }
     
     .intro-content {
-        grid-column: 1 / -1;
-        padding: 0 var(--container-padding);
+        grid-column: 2 / 10;
     }
     
     .intro-heading {
@@ -1510,12 +1517,12 @@ main{
 
 @media (max-width: 809px) {
     .page-title {
-        grid-column: 1/5;
+        grid-column: 2/5;
     }
 
 
     .intro-content {
-        padding: 0 var(--container-padding);
+        grid-column: 2 / 12;
     }
     
     .intro-heading {
@@ -1554,7 +1561,7 @@ main{
 /* Single Article Styles */
 .news-article {
     grid-column: 3 / 9; /* Matches DSL width approx */
-    margin-top: 60px;
+    margin-top: var(--spacing-md)
 }
 
 .article-header {
@@ -1595,6 +1602,7 @@ main{
     font-weight: 400;
     color: var(--primary-blue);
     line-height: 1.2;
+    margin-top: var(--spacing-md);
 }
 
 .article-content {
@@ -1774,7 +1782,7 @@ a {
 /* News List Responsive */
 @media (max-width: 1199px) {
     .news-list-container {
-        grid-column: 3/ 10; /* Expand to fill space if sidebar moves or just take more space */
+        grid-column: 3/ 11; /* Expand to fill space if sidebar moves or just take more space */
     }
     
 }
@@ -1804,7 +1812,9 @@ a {
 }
 
 @media (max-width: 1199px) {
-    .news-list { column-gap: var(--spacing-xl); }
+    .news-list { column-gap: var(--spacing-lg); 
+    
+    }
 }
 
 @media (max-width: 809px) {
