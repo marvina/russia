@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,44 +9,48 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Using Playfair Display as a fallback for 'Metal' if available, and Noto Sans/Serif SC -->
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
+    <canvas id="bg-canvas"></canvas>
     <header class="site-header main-grid">
-        
-            <div class="logo-container">
-                <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
-                    <img src="assets/images/logo-left.svg" alt="返回首页" class="header-logo-left">
-                </a>
-                <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
-                    <img src="assets/images/logo-right.svg" alt="返回首页" class="header-logo-right">
-                </a>
-            </div>
 
-            <div class="header-text">
-                            <p class="cn-name">山东工艺美术学院</p>
-                            <p class="ru-name">俄罗斯圣彼得堡国立工业技术与设计大学</p>
-                            <p class="program-name">工业设计专业本科教育项目</p>
-             </div>
-                   
+        <div class="logo-container">
+            <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
+                <img src="assets/images/logo-left.svg" alt="返回首页" class="header-logo-left">
+            </a>
+            <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
+                <img src="assets/images/logo-right.svg" alt="返回首页" class="header-logo-right">
+            </a>
+        </div>
 
-             <nav id="primary-menu" class="primary-menu">
-                <ul>
-                    <li><a href="subpage.html">项目介绍</a></li>
-                    <li><a href="syllabus.html">课程设置</a></li>
-                    <li><a href="lecture.html">学术讲座</a></li>
-                    <li><a href="news-list.html">新闻活动</a></li>
-                    
-                    <li><a href="#">联系我们</a></li>
-                </ul>
-            </nav>
+        <div class="header-text">
+            <p class="cn-name">山东工艺美术学院</p>
+            <p class="ru-name">俄罗斯圣彼得堡国立工业技术与设计大学</p>
+            <p class="program-name">工业设计专业本科教育项目</p>
+        </div>
 
-            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
-                <img src="assets/images/menu.svg" alt="Menu" class="nav-icon">
-            </button>
 
-        
-        
+        <nav id="primary-menu" class="primary-menu">
+            <ul>
+                <li><a href="subpage.html">项目介绍</a></li>
+                <li><a href="syllabus.html">课程设置</a></li>
+                <li><a href="lecture.html">学术讲座</a></li>
+                <li><a href="news-list.html">新闻活动</a></li>
+
+                <li><a href="#">联系我们</a></li>
+            </ul>
+        </nav>
+
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+            <img src="assets/images/menu.svg" alt="Menu" class="nav-icon">
+        </button>
+
+
+
     </header>
 
     <main>
@@ -54,17 +59,28 @@
             <div class="hero-content">
                 <h1 class="hero-title">
                     <span class="line-1">Design Beyond Borders</span>
-                    
+
                 </h1>
                 <div class="hero-arrow">
                     <svg width="156" height="22" viewBox="0 0 156 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M0 21.5H156" stroke="#414141"/>
-                        <path d="M122 0.5L155.5 21L122 41.5" stroke="#414141"/>
+                        <path d="M0 21.5H156" stroke="#414141" />
+                        <path d="M122 0.5L155.5 21L122 41.5" stroke="#414141" />
                     </svg>
                 </div>
             </div>
             <div class="hero-image-wrapper">
-                <img src="assets/images/hero.png" alt="Design Beyond Borders" class="hero-image">
+                <video autoplay loop muted playsinline class="hero-image" poster="assets/images/hero.png" id="hero-video">
+                    <source src="assets/hero.mp4" type="video/mp4">
+                    您的浏览器不支持 HTML5 视频。
+                </video>
+                <button id="video-control" class="video-control-btn" aria-label="Pause Video">
+                    <svg class="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                    <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display: none;">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
             </div>
         </section>
 
@@ -72,7 +88,7 @@
         <section class="schools-section">
             <div class="schools-row main-grid">
                 <div class="sdada-text">
-                    <img src="assets/images/logo-suad.svg" alt="SDADA Logo" >
+                    <img src="assets/images/logo-suad.svg" alt="SDADA Logo">
                     <div class="details details-block">
                         <p class="highlight">设计学</p>
                         <p>软科学科排名全国第 7 名</p>
@@ -114,11 +130,13 @@
                         </div>
                     </div>
                     <div class="en-name-tag">
-                        <span class="decorative-text-ru">Saint Petersburg State University of<br>Industrial Technologies and Design</span>
+                        <span class="decorative-text-ru">Saint Petersburg State University of<br>Industrial Technologies
+                            and Design</span>
                     </div>
                 </div>
                 <div class="spbsuitd-text">
-                    <h3 class="ru-title">ПРОМТЕХДИЗАЙН Санкт-Петербургский государственный университет промышленных технологий и дизайна</h3>
+                    <h3 class="ru-title">ПРОМТЕХДИЗАЙН Санкт-Петербургский государственный университет промышленных
+                        технологий и дизайна</h3>
                     <p class="cn-subtitle">圣彼得堡国立工业技术与设计大学</p>
                     <div class="details details-block">
                         <p class="highlight">工业设计专业</p>
@@ -196,13 +214,17 @@
                     </div>
                     <div class="lectures-controls">
                         <button class="carousel-btn prev" aria-label="Previous lectures">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
                             </svg>
                         </button>
                         <button class="carousel-btn next" aria-label="Next lectures">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
                             </svg>
                         </button>
                     </div>
@@ -225,19 +247,19 @@
                     <div class="courses-list">
                         <div class="course-item" data-image="assets/images/course_side.png" tabindex="0">
                             <h3>产品设计方法</h3>
-                            
+
                         </div>
                         <div class="course-item" data-image="assets/images/rect3.png" tabindex="0">
                             <h3>交互设计</h3>
-                           
+
                         </div>
                         <div class="course-item" data-image="assets/images/rect4.png" tabindex="0">
                             <h3>服务设计方法</h3>
-                            
+
                         </div>
                         <div class="course-item" data-image="assets/images/rect5.png" tabindex="0">
                             <h3>智能产品设计</h3>
-                            
+
                         </div>
                         <a href="#" class="view-all">查看所有课程 ↗</a>
                     </div>
@@ -253,5 +275,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="scripts/background.js"></script>
 </body>
+
 </html>

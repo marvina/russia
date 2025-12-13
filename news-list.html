@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,10 +8,14 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
 </head>
+
 <body>
+    <canvas id="bg-canvas"></canvas>
     <header class="site-header main-grid">
         <div class="logo-container">
             <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
@@ -45,119 +50,126 @@
     </header>
 
     <main>
-    <div class="page-title-wrapper main-grid relative">
-        <h1 class="page-title ">新闻活动</h1>
-    </div>
-    <div class="content">
-        <div class="main-grid">
-            <!-- List Container -->
-            <div class="news-list-container">
-                <div class="news-list">
-                    <!-- Item 1 -->
-                    <article class="news-list-item">
-                        <div class="news-thumb">
-                            <img src="assets/images/news-thumb-1.jpg" alt="News Thumbnail" loading="lazy">
-                        </div>
-                        <div class="news-info">
-                            <h2 class="news-title">山东工艺美术学院中俄合作办学项目2024级新生见面会举行</h2>
-                            <p class="news-excerpt">10月28日下午，山东工艺美术学院中俄合作办学项目2024级新生见面会在长清校区举行。学校党委委员、副校长张艳霞出席并讲话。</p>
-                            <div class="news-meta">
-                                <span class="date">2024.10.28</span>
+        <div class="page-title-wrapper main-grid relative">
+            <h1 class="page-title ">新闻活动</h1>
+        </div>
+        <div class="content">
+            <div class="main-grid">
+                <!-- List Container -->
+                <div class="news-list-container">
+                    <div class="news-list">
+                        <!-- Item 1 -->
+                        <article class="news-list-item">
+                            <div class="news-thumb">
+                                <img src="assets/images/news-thumb-1.jpg" alt="News Thumbnail" loading="lazy">
                             </div>
-                        </div>
-                    </article>
+                            <div class="news-info">
+                                <h2 class="news-title">山东工艺美术学院中俄合作办学项目2024级新生见面会举行</h2>
+                                <p class="news-excerpt">10月28日下午，山东工艺美术学院中俄合作办学项目2024级新生见面会在长清校区举行。学校党委委员、副校长张艳霞出席并讲话。
+                                </p>
+                                <div class="news-meta">
+                                    <span class="date">2024.10.28</span>
+                                </div>
+                            </div>
+                        </article>
 
-                    <!-- Item 4 -->
-                    <article class="news-list-item">
-                        <div class="news-thumb">
-                            <img src="assets/images/news-thumb-1.jpg" alt="News Thumbnail" loading="lazy">
-                        </div>
-                        <div class="news-info">
-                            <h2 class="news-title">山东工艺美术学院中俄合作办学项目</h2>
-                            <p class="news-excerpt">新生见面会简报。</p>
-                            <div class="news-meta">
-                                <span class="date">2024.10.28</span>
+                        <!-- Item 4 -->
+                        <article class="news-list-item">
+                            <div class="news-thumb">
+                                <img src="assets/images/news-thumb-1.jpg" alt="News Thumbnail" loading="lazy">
                             </div>
-                        </div>
-                    </article>
+                            <div class="news-info">
+                                <h2 class="news-title">山东工艺美术学院中俄合作办学项目</h2>
+                                <p class="news-excerpt">新生见面会简报。</p>
+                                <div class="news-meta">
+                                    <span class="date">2024.10.28</span>
+                                </div>
+                            </div>
+                        </article>
 
-                    <!-- Item 5 -->
-                    <article class="news-list-item">
-                        <div class="news-thumb">
-                            <img src="assets/images/news-thumb-2.jpg" alt="News Thumbnail" loading="lazy">
-                        </div>
-                        <div class="news-info">
-                            <h2 class="news-title">中俄设计艺术高校联盟成立大会在济南召开</h2>
-                            <p class="news-excerpt">为深化中俄两国在设计艺术教育领域的合作与交流，共同培养具有国际视野的高素质设计人才，中俄设计艺术高校联盟成立大会近日在济南召开。来自中俄两国的多所知名艺术院校代表齐聚一堂，共同探讨未来设计教育的发展方向与合作机遇。此次大会的召开标志着中俄设计教育合作迈上了新的台阶。</p>
-                            <div class="news-meta">
-                                <span class="date">2024.09.15</span>
+                        <!-- Item 5 -->
+                        <article class="news-list-item">
+                            <div class="news-thumb">
+                                <img src="assets/images/news-thumb-2.jpg" alt="News Thumbnail" loading="lazy">
                             </div>
-                        </div>
-                    </article>
+                            <div class="news-info">
+                                <h2 class="news-title">中俄设计艺术高校联盟成立大会在济南召开</h2>
+                                <p class="news-excerpt">
+                                    为深化中俄两国在设计艺术教育领域的合作与交流，共同培养具有国际视野的高素质设计人才，中俄设计艺术高校联盟成立大会近日在济南召开。来自中俄两国的多所知名艺术院校代表齐聚一堂，共同探讨未来设计教育的发展方向与合作机遇。此次大会的召开标志着中俄设计教育合作迈上了新的台阶。
+                                </p>
+                                <div class="news-meta">
+                                    <span class="date">2024.09.15</span>
+                                </div>
+                            </div>
+                        </article>
 
-                    <!-- Item 2 -->
-                    <article class="news-list-item">
-                        <div class="news-thumb">
-                            <img src="assets/images/news-thumb-2.jpg" alt="News Thumbnail" loading="lazy">
-                        </div>
-                        <div class="news-info">
-                            <h2 class="news-title">中俄设计艺术高校联盟成立大会在济南召开</h2>
-                            <p class="news-excerpt">为深化中俄两国在设计艺术教育领域的合作与交流，共同培养具有国际视野的高素质设计人才，中俄设计艺术高校联盟成立大会近日在济南召开。</p>
-                            <div class="news-meta">
-                                <span class="date">2024.09.15</span>
+                        <!-- Item 2 -->
+                        <article class="news-list-item">
+                            <div class="news-thumb">
+                                <img src="assets/images/news-thumb-2.jpg" alt="News Thumbnail" loading="lazy">
                             </div>
-                        </div>
-                    </article>
+                            <div class="news-info">
+                                <h2 class="news-title">中俄设计艺术高校联盟成立大会在济南召开</h2>
+                                <p class="news-excerpt">为深化中俄两国在设计艺术教育领域的合作与交流，共同培养具有国际视野的高素质设计人才，中俄设计艺术高校联盟成立大会近日在济南召开。
+                                </p>
+                                <div class="news-meta">
+                                    <span class="date">2024.09.15</span>
+                                </div>
+                            </div>
+                        </article>
 
-                    <!-- Item 3 -->
-                    <article class="news-list-item">
-                        <div class="news-thumb">
-                            <img src="assets/images/news-thumb-3.jpg" alt="News Thumbnail" loading="lazy">
-                        </div>
-                        <div class="news-info">
-                            <h2 class="news-title">2024-2025学年第一学期中俄合作办学项目教学工作会议召开</h2>
-                            <p class="news-excerpt">为确保新学期教学工作顺利开展，进一步提升中俄合作办学项目教学质量，我校召开了2024-2025学年第一学期中俄合作办学项目教学工作会议。</p>
-                            <div class="news-meta">
-                                <span class="date">2024.09.02</span>
+                        <!-- Item 3 -->
+                        <article class="news-list-item">
+                            <div class="news-thumb">
+                                <img src="assets/images/news-thumb-3.jpg" alt="News Thumbnail" loading="lazy">
                             </div>
-                        </div>
-                    </article>
+                            <div class="news-info">
+                                <h2 class="news-title">2024-2025学年第一学期中俄合作办学项目教学工作会议召开</h2>
+                                <p class="news-excerpt">
+                                    为确保新学期教学工作顺利开展，进一步提升中俄合作办学项目教学质量，我校召开了2024-2025学年第一学期中俄合作办学项目教学工作会议。</p>
+                                <div class="news-meta">
+                                    <span class="date">2024.09.02</span>
+                                </div>
+                            </div>
+                        </article>
 
-                    <!-- Item 6 -->
-                    <article class="news-list-item">
-                        <div class="news-thumb">
-                            <img src="assets/images/news-thumb-3.jpg" alt="News Thumbnail" loading="lazy">
-                        </div>
-                        <div class="news-info">
-                            <h2 class="news-title">教学工作会议</h2>
-                            <p class="news-excerpt">为确保新学期教学工作顺利开展，我校召开了教学工作会议。</p>
-                            <div class="news-meta">
-                                <span class="date">2024.09.02</span>
+                        <!-- Item 6 -->
+                        <article class="news-list-item">
+                            <div class="news-thumb">
+                                <img src="assets/images/news-thumb-3.jpg" alt="News Thumbnail" loading="lazy">
                             </div>
-                        </div>
-                    </article>
+                            <div class="news-info">
+                                <h2 class="news-title">教学工作会议</h2>
+                                <p class="news-excerpt">为确保新学期教学工作顺利开展，我校召开了教学工作会议。</p>
+                                <div class="news-meta">
+                                    <span class="date">2024.09.02</span>
+                                </div>
+                            </div>
+                        </article>
 
-                    <!-- Item 7 -->
-                    <article class="news-list-item">
-                        <div class="news-thumb">
-                            <img src="assets/images/news-thumb-1.jpg" alt="News Thumbnail" loading="lazy">
-                        </div>
-                        <div class="news-info">
-                            <h2 class="news-title">山东工艺美术学院中俄合作办学项目2024级新生见面会举行</h2>
-                            <p class="news-excerpt">10月28日下午，山东工艺美术学院中俄合作办学项目2024级新生见面会在长清校区举行。学校党委委员、副校长张艳霞出席并讲话。会上，项目负责人详细介绍了中俄合作办学的历史背景、培养模式以及未来的发展规划，勉励同学们珍惜机会，努力学习，成为具有国际视野的优秀设计人才。</p>
-                            <div class="news-meta">
-                                <span class="date">2024.10.28</span>
+                        <!-- Item 7 -->
+                        <article class="news-list-item">
+                            <div class="news-thumb">
+                                <img src="assets/images/news-thumb-1.jpg" alt="News Thumbnail" loading="lazy">
                             </div>
-                        </div>
-                    </article>
+                            <div class="news-info">
+                                <h2 class="news-title">山东工艺美术学院中俄合作办学项目2024级新生见面会举行</h2>
+                                <p class="news-excerpt">
+                                    10月28日下午，山东工艺美术学院中俄合作办学项目2024级新生见面会在长清校区举行。学校党委委员、副校长张艳霞出席并讲话。会上，项目负责人详细介绍了中俄合作办学的历史背景、培养模式以及未来的发展规划，勉励同学们珍惜机会，努力学习，成为具有国际视野的优秀设计人才。
+                                </p>
+                                <div class="news-meta">
+                                    <span class="date">2024.10.28</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
                 </div>
-            </div>
 
 
             </div>
         </div>
-    </div>
-</main>
+        </div>
+    </main>
     <footer class="site-footer main-grid" style="padding-bottom: 40px;">
         <div class="footer-logo">
             <img src="assets/images/logo-suad.svg" alt="University Logo">
@@ -165,5 +177,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="scripts/background.js"></script>
 </body>
+
 </html>

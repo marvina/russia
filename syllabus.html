@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,10 +8,14 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
 </head>
+
 <body>
+    <canvas id="bg-canvas"></canvas>
     <header class="site-header main-grid">
         <div class="logo-container">
             <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
@@ -43,240 +48,272 @@
 
     <main>
 
-    <div class="page-title-wrapper main-grid relative">
-        <div class="syllabus-title-wrapper">
-            <h1 class="syllabus-title">课程体系</h1>
-        </div>
-            
-        
+        <div class="page-title-wrapper main-grid relative">
+            <div class="syllabus-title-wrapper">
+                <h1 class="syllabus-title">课程体系</h1>
+            </div>
+
+
             <!-- Image -->
-        <div class="syllabus-image-wrapper">
+            <div class="syllabus-image-wrapper">
                 <img src="assets/images/sdada-images-2.jpg" alt="Syllabus Hero">
             </div>
-       
 
-        <!-- Intro Text -->
-        <div class="syllabus-intro">
+
+            <!-- Intro Text -->
+            <div class="syllabus-intro">
                 <p>
                     中方山东工艺美术学院位于山东省济南市，始建于1973年，是目前国内独立设置的公办艺术院校中唯一一所设计类大学。学校是国家“十三五”产教融合发展工程建设单位、山东省首批应用型人才培养特色名校工程建设单位、山东省2024—2029年博士学位授予立项建设单位。
                 </p>
             </div>
-        
-    </div>
 
-    <div class="content">
-
-
-        <div class="main-grid">
-                 <div class="syllabus-list-container">
-                      <!-- Year 1 -->
-                      <div class="year-section">
-                          <h2 class="year-title">一年级</h2>
-                          <ul class="course-list">
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-1" id="course-y1-1-label">
-                                          <span class="course-name">产品设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y1-1" class="course-panel" role="region" aria-labelledby="course-y1-1-label" hidden>
-                                      <p class="course-desc">系统介绍产品设计流程与方法，包括用户研究、需求分析、概念生成、原型迭代与设计验证，结合真实案例完成练习。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-2" id="course-y1-2-label">
-                                          <span class="course-name">交互设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y1-2" class="course-panel" role="region" aria-labelledby="course-y1-2-label" hidden>
-                                      <p class="course-desc">聚焦人与产品的交互体验，涵盖信息架构、界面设计原则、可用性测试与原型工具应用，强调以用户为中心的设计。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-3" id="course-y1-3-label">
-                                          <span class="course-name">服务设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y1-3" class="course-panel" role="region" aria-labelledby="course-y1-3-label" hidden>
-                                      <p class="course-desc">以用户旅程为核心，学习服务蓝图、接触点设计与跨渠道体验整合，掌握系统性思维构建完整服务方案。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-4" id="course-y1-4-label">
-                                          <span class="course-name">智能产品设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y1-4" class="course-panel" role="region" aria-labelledby="course-y1-4-label" hidden>
-                                      <p class="course-desc">结合传感器、AI 与物联网开展智能交互产品设计，强调硬件/软件协同与数据驱动体验的落地实现。</p>
-                                  </div>
-                              </li>
-                          </ul>
-                      </div>
-                      
-                      <!-- Year 2 -->
-                      <div class="year-section">
-                          <h2 class="year-title">二年级</h2>
-                          <ul class="course-list">
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-1" id="course-y2-1-label">
-                                          <span class="course-name">产品设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y2-1" class="course-panel" role="region" aria-labelledby="course-y2-1-label" hidden>
-                                      <p class="course-desc">在基础方法上强化需求拆解与概念深化，训练跨学科协作与批判性思维，提升产品方案的可行性与创新性。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-2" id="course-y2-2-label">
-                                          <span class="course-name">交互设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y2-2" class="course-panel" role="region" aria-labelledby="course-y2-2-label" hidden>
-                                      <p class="course-desc">深入人机交互原则与行为设计，研究反馈与状态管理，运用高保真原型开展用户测试与迭代优化。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-3" id="course-y2-3-label">
-                                          <span class="course-name">服务设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y2-3" class="course-panel" role="region" aria-labelledby="course-y2-3-label" hidden>
-                                      <p class="course-desc">围绕真实场景开展服务创新，构建端到端的服务蓝图与关键接触点方案，评估运营与实施路径。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-4" id="course-y2-4-label">
-                                          <span class="course-name">智能产品设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y2-4" class="course-panel" role="region" aria-labelledby="course-y2-4-label" hidden>
-                                      <p class="course-desc">面向复杂使用场景设计智能功能与数据流，关注隐私、安全与可持续性，完成多模态交互原型。</p>
-                                  </div>
-                              </li>
-                          </ul>
-                      </div>
-
-                      <!-- Year 3 -->
-                      <div class="year-section">
-                          <h2 class="year-title">三年级</h2>
-                          <ul class="course-list">
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-1" id="course-y3-1-label">
-                                          <span class="course-name">产品设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y3-1" class="course-panel" role="region" aria-labelledby="course-y3-1-label" hidden>
-                                      <p class="course-desc">强调产品策略与竞争分析，完善商业模式与品牌叙事，将设计落到工程实现与成本控制的综合考量。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-2" id="course-y3-2-label">
-                                          <span class="course-name">交互设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y3-2" class="course-panel" role="region" aria-labelledby="course-y3-2-label" hidden>
-                                      <p class="course-desc">面向复杂系统与跨平台体验，设计任务流与信息架构，验证可用性与可访问性并形成设计规范。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-3" id="course-y3-3-label">
-                                          <span class="course-name">服务设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y3-3" class="course-panel" role="region" aria-labelledby="course-y3-3-label" hidden>
-                                      <p class="course-desc">从组织与运营视角完善服务方案，联动数据监测与绩效指标，推进试点落地与持续优化机制。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-4" id="course-y3-4-label">
-                                          <span class="course-name">智能产品设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y3-4" class="course-panel" role="region" aria-labelledby="course-y3-4-label" hidden>
-                                      <p class="course-desc">探索人工智能在设计中的应用，构建智能行为与场景脚本，评估算法偏见与伦理合规要求。</p>
-                                  </div>
-                              </li>
-                          </ul>
-                      </div>
-
-                      <!-- Year 4 -->
-                      <div class="year-section">
-                          <h2 class="year-title">四年级</h2>
-                          <ul class="course-list">
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-1" id="course-y4-1-label">
-                                          <span class="course-name">产品设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y4-1" class="course-panel" role="region" aria-labelledby="course-y4-1-label" hidden>
-                                      <p class="course-desc">以毕业设计为导向，整合策略、体验与工程实现，完成从概念到样机的系统化设计与展示。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-2" id="course-y4-2-label">
-                                          <span class="course-name">交互设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y4-2" class="course-panel" role="region" aria-labelledby="course-y4-2-label" hidden>
-                                      <p class="course-desc">产出成熟交互规范与组件库，确保跨平台一致性与可访问性，通过用户测试完善最终方案。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-3" id="course-y4-3-label">
-                                          <span class="course-name">服务设计方法</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y4-3" class="course-panel" role="region" aria-labelledby="course-y4-3-label" hidden>
-                                      <p class="course-desc">完成服务方案的试运行与评估，形成运营手册与监测机制，为项目汇报与推广提供支撑。</p>
-                                  </div>
-                              </li>
-                              <li>
-                                  <div class="course-item">
-                                      <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-4" id="course-y4-4-label">
-                                          <span class="course-name">智能产品设计</span>
-                                          <span class="arrow">↗</span>
-                                      </button>
-                                  </div>
-                                  <div id="course-y4-4" class="course-panel" role="region" aria-labelledby="course-y4-4-label" hidden>
-                                      <p class="course-desc">聚焦智能系统的稳定性与可维护性，完善数据采集、模型部署与隐私保护，展示最终成果。</p>
-                                  </div>
-                              </li>
-                          </ul>
-                      </div>
-                  </div>
-                      </div>
         </div>
-    </div>
-</main>
+
+        <div class="content">
+
+
+            <div class="main-grid">
+                <div class="syllabus-list-container">
+                    <!-- Year 1 -->
+                    <div class="year-section">
+                        <h2 class="year-title">一年级</h2>
+                        <ul class="course-list">
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-1"
+                                        id="course-y1-1-label">
+                                        <span class="course-name">产品设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y1-1" class="course-panel" role="region"
+                                    aria-labelledby="course-y1-1-label" hidden>
+                                    <p class="course-desc">系统介绍产品设计流程与方法，包括用户研究、需求分析、概念生成、原型迭代与设计验证，结合真实案例完成练习。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-2"
+                                        id="course-y1-2-label">
+                                        <span class="course-name">交互设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y1-2" class="course-panel" role="region"
+                                    aria-labelledby="course-y1-2-label" hidden>
+                                    <p class="course-desc">聚焦人与产品的交互体验，涵盖信息架构、界面设计原则、可用性测试与原型工具应用，强调以用户为中心的设计。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-3"
+                                        id="course-y1-3-label">
+                                        <span class="course-name">服务设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y1-3" class="course-panel" role="region"
+                                    aria-labelledby="course-y1-3-label" hidden>
+                                    <p class="course-desc">以用户旅程为核心，学习服务蓝图、接触点设计与跨渠道体验整合，掌握系统性思维构建完整服务方案。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y1-4"
+                                        id="course-y1-4-label">
+                                        <span class="course-name">智能产品设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y1-4" class="course-panel" role="region"
+                                    aria-labelledby="course-y1-4-label" hidden>
+                                    <p class="course-desc">结合传感器、AI 与物联网开展智能交互产品设计，强调硬件/软件协同与数据驱动体验的落地实现。</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Year 2 -->
+                    <div class="year-section">
+                        <h2 class="year-title">二年级</h2>
+                        <ul class="course-list">
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-1"
+                                        id="course-y2-1-label">
+                                        <span class="course-name">产品设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y2-1" class="course-panel" role="region"
+                                    aria-labelledby="course-y2-1-label" hidden>
+                                    <p class="course-desc">在基础方法上强化需求拆解与概念深化，训练跨学科协作与批判性思维，提升产品方案的可行性与创新性。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-2"
+                                        id="course-y2-2-label">
+                                        <span class="course-name">交互设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y2-2" class="course-panel" role="region"
+                                    aria-labelledby="course-y2-2-label" hidden>
+                                    <p class="course-desc">深入人机交互原则与行为设计，研究反馈与状态管理，运用高保真原型开展用户测试与迭代优化。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-3"
+                                        id="course-y2-3-label">
+                                        <span class="course-name">服务设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y2-3" class="course-panel" role="region"
+                                    aria-labelledby="course-y2-3-label" hidden>
+                                    <p class="course-desc">围绕真实场景开展服务创新，构建端到端的服务蓝图与关键接触点方案，评估运营与实施路径。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y2-4"
+                                        id="course-y2-4-label">
+                                        <span class="course-name">智能产品设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y2-4" class="course-panel" role="region"
+                                    aria-labelledby="course-y2-4-label" hidden>
+                                    <p class="course-desc">面向复杂使用场景设计智能功能与数据流，关注隐私、安全与可持续性，完成多模态交互原型。</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Year 3 -->
+                    <div class="year-section">
+                        <h2 class="year-title">三年级</h2>
+                        <ul class="course-list">
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-1"
+                                        id="course-y3-1-label">
+                                        <span class="course-name">产品设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y3-1" class="course-panel" role="region"
+                                    aria-labelledby="course-y3-1-label" hidden>
+                                    <p class="course-desc">强调产品策略与竞争分析，完善商业模式与品牌叙事，将设计落到工程实现与成本控制的综合考量。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-2"
+                                        id="course-y3-2-label">
+                                        <span class="course-name">交互设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y3-2" class="course-panel" role="region"
+                                    aria-labelledby="course-y3-2-label" hidden>
+                                    <p class="course-desc">面向复杂系统与跨平台体验，设计任务流与信息架构，验证可用性与可访问性并形成设计规范。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-3"
+                                        id="course-y3-3-label">
+                                        <span class="course-name">服务设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y3-3" class="course-panel" role="region"
+                                    aria-labelledby="course-y3-3-label" hidden>
+                                    <p class="course-desc">从组织与运营视角完善服务方案，联动数据监测与绩效指标，推进试点落地与持续优化机制。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y3-4"
+                                        id="course-y3-4-label">
+                                        <span class="course-name">智能产品设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y3-4" class="course-panel" role="region"
+                                    aria-labelledby="course-y3-4-label" hidden>
+                                    <p class="course-desc">探索人工智能在设计中的应用，构建智能行为与场景脚本，评估算法偏见与伦理合规要求。</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Year 4 -->
+                    <div class="year-section">
+                        <h2 class="year-title">四年级</h2>
+                        <ul class="course-list">
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-1"
+                                        id="course-y4-1-label">
+                                        <span class="course-name">产品设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y4-1" class="course-panel" role="region"
+                                    aria-labelledby="course-y4-1-label" hidden>
+                                    <p class="course-desc">以毕业设计为导向，整合策略、体验与工程实现，完成从概念到样机的系统化设计与展示。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-2"
+                                        id="course-y4-2-label">
+                                        <span class="course-name">交互设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y4-2" class="course-panel" role="region"
+                                    aria-labelledby="course-y4-2-label" hidden>
+                                    <p class="course-desc">产出成熟交互规范与组件库，确保跨平台一致性与可访问性，通过用户测试完善最终方案。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-3"
+                                        id="course-y4-3-label">
+                                        <span class="course-name">服务设计方法</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y4-3" class="course-panel" role="region"
+                                    aria-labelledby="course-y4-3-label" hidden>
+                                    <p class="course-desc">完成服务方案的试运行与评估，形成运营手册与监测机制，为项目汇报与推广提供支撑。</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="course-item">
+                                    <button class="course-toggle" aria-expanded="false" aria-controls="course-y4-4"
+                                        id="course-y4-4-label">
+                                        <span class="course-name">智能产品设计</span>
+                                        <span class="arrow">↗</span>
+                                    </button>
+                                </div>
+                                <div id="course-y4-4" class="course-panel" role="region"
+                                    aria-labelledby="course-y4-4-label" hidden>
+                                    <p class="course-desc">聚焦智能系统的稳定性与可维护性，完善数据采集、模型部署与隐私保护，展示最终成果。</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </main>
     <footer class="site-footer main-grid" style="padding-bottom: 40px;">
         <div class="footer-logo">
             <img src="assets/images/logo-suad.svg" alt="University Logo">
@@ -284,5 +321,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="scripts/background.js"></script>
 </body>
+
 </html>
