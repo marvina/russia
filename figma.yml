@@ -1,0 +1,2473 @@
+metadata:
+  name: 合作办学
+  components: {}
+  componentSets: {}
+nodes:
+  - id: '3:2'
+    name: Desktop - 1
+    type: FRAME
+    layout: layout_DHQ6SW
+    fills: fill_R2XBJU
+    children:
+      - id: '34:18'
+        name: footer
+        type: IMAGE-SVG
+        layout: layout_68QTHN
+      - id: '34:17'
+        name: section course
+        type: GROUP
+        layout: layout_4W54SN
+        children:
+          - id: '8:35'
+            name: 核心课程
+            type: TEXT
+            layout: layout_XHO5BI
+            text: 核心课程
+            textStyle: style_QWIXG0
+            fills: fill_MN2D1Q
+          - id: '34:15'
+            name: list
+            type: GROUP
+            layout: layout_VANJI3
+            borderRadius: 0px 0px 0px 0px
+            children:
+              - id: '8:36'
+                name: 产品设计方法
+                type: TEXT
+                layout: layout_7B2H8D
+                text: 产品设计方法
+                textStyle: style_HWSSAK
+                fills: fill_86540K
+              - id: '8:42'
+                name: 交互设计
+                type: TEXT
+                layout: layout_5IXABF
+                text: 交互设计
+                textStyle: style_HWSSAK
+                fills: fill_86540K
+              - id: '8:43'
+                name: 服务设计方法
+                type: TEXT
+                layout: layout_X96TUE
+                text: 服务设计方法
+                textStyle: style_HWSSAK
+                fills: fill_86540K
+              - id: '8:44'
+                name: 智能产品设计
+                type: TEXT
+                layout: layout_DSRE84
+                text: 智能产品设计
+                textStyle: style_HWSSAK
+                fills: fill_86540K
+              - id: '8:37'
+                name: Line 5
+                type: LINE
+                layout: layout_IWL99J
+                strokes: stroke_MSIAP3
+              - id: '8:38'
+                name: Line 6
+                type: LINE
+                layout: layout_8G1SUA
+                strokes: stroke_MSIAP3
+              - id: '8:39'
+                name: Line 7
+                type: LINE
+                layout: layout_MU7GSQ
+                strokes: stroke_MSIAP3
+              - id: '8:40'
+                name: Line 8
+                type: LINE
+                layout: layout_VW2XYL
+                strokes: stroke_MSIAP3
+              - id: '8:41'
+                name: Line 9
+                type: LINE
+                layout: layout_BD090L
+                strokes: stroke_MSIAP3
+          - id: '8:45'
+            name: Rectangle 8
+            type: RECTANGLE
+            layout: layout_MJGXSQ
+            fills: fill_HXJSBB
+          - id: '34:16'
+            name: link
+            type: GROUP
+            layout: layout_MUR2EK
+            children:
+              - id: '8:28'
+                name: 查看所有课程
+                type: TEXT
+                layout: layout_8MJDLU
+                text: 查看所有课程
+                textStyle: style_PI6ZLZ
+                fills: fill_86540K
+              - id: '10:54'
+                name: Group 4
+                type: IMAGE-SVG
+                layout: layout_LFCT62
+      - id: '34:3'
+        name: hero
+        type: GROUP
+        layout: layout_MJFBPA
+        children:
+          - id: '8:11'
+            name: hero_img
+            type: RECTANGLE
+            layout: layout_LSSOTI
+            fills: fill_OX5VBI
+          - id: '7:10'
+            name: arrow
+            type: IMAGE-SVG
+            layout: layout_86TIN3
+          - id: '6:41'
+            name: Design Beyond Borders
+            type: TEXT
+            layout: layout_G17R7Y
+            text: Design Beyond Borders
+            textStyle: style_GL3VDH
+            fills: fill_NXOH0A
+            effects: effect_GUO3F2
+      - id: '34:14'
+        name: section lecture
+        type: GROUP
+        layout: layout_V50GSS
+        children:
+          - id: '8:22'
+            name: title_学术讲座
+            type: TEXT
+            layout: layout_X56QUM
+            text: 学术讲座
+            textStyle: style_QWIXG0
+            fills: fill_MN2D1Q
+          - id: '34:11'
+            name: lecture1
+            type: GROUP
+            layout: layout_8ZVAU4
+            children:
+              - id: '8:15'
+                name: poster1
+                type: RECTANGLE
+                layout: layout_QLV63Y
+                fills: fill_5ARW9N
+              - id: '8:26'
+                name: 未来界面：AI 与交互设计的新范式
+                type: TEXT
+                layout: layout_KK3DM8
+                text: 未来界面：AI 与交互设计的新范式
+                textStyle: style_4YVTRF
+                fills: fill_8JTFF5
+              - id: '8:27'
+                name: 下周一 下午三点
+                type: TEXT
+                layout: layout_7RV4IN
+                text: ' 下周一 下午三点'
+                textStyle: style_UX8EQR
+                fills: fill_86540K
+          - id: '34:12'
+            name: lecture2
+            type: GROUP
+            layout: layout_NR4BA4
+            children:
+              - id: '8:16'
+                name: Rectangle 5
+                type: RECTANGLE
+                layout: layout_Z4YGCE
+                fills: fill_DDPKAS
+              - id: '8:30'
+                name: 下周一 下午三点
+                type: TEXT
+                layout: layout_BLE74Z
+                text: ' 下周一 下午三点'
+                textStyle: style_UX8EQR
+                fills: fill_86540K
+              - id: '8:32'
+                name: 用户研究的误区：我们到底忽略了什么？
+                type: TEXT
+                layout: layout_PG2LMX
+                text: 用户研究的误区：我们到底忽略了什么？
+                textStyle: style_4YVTRF
+                fills: fill_8JTFF5
+          - id: '34:13'
+            name: lecture3
+            type: GROUP
+            layout: layout_VVFNNU
+            children:
+              - id: '8:17'
+                name: Rectangle 6
+                type: RECTANGLE
+                layout: layout_ARFOAL
+                fills: fill_4U4WJA
+              - id: '8:34'
+                name: 下周一 下午三点
+                type: TEXT
+                layout: layout_VD7F0J
+                text: ' 下周一 下午三点'
+                textStyle: style_UX8EQR
+                fills: fill_86540K
+              - id: '8:33'
+                name: 创意不是灵感：设计思维的科学方法
+                type: TEXT
+                layout: layout_H4K81F
+                text: 创意不是灵感：设计思维的科学方法
+                textStyle: style_4YVTRF
+                fills: fill_8JTFF5
+      - id: '34:10'
+        name: spsu
+        type: GROUP
+        layout: layout_J23BZT
+        children:
+          - id: '10:79'
+            name: arrow
+            type: IMAGE-SVG
+            layout: layout_RVGA19
+            strokes: stroke_OCFMSJ
+          - id: '8:14'
+            name: images
+            type: RECTANGLE
+            layout: layout_YTO6CH
+            fills: fill_CY8SAX
+          - id: '34:9'
+            name: en_title
+            type: GROUP
+            layout: layout_42I6B0
+            children:
+              - id: '10:72'
+                name: Rectangle 11
+                type: RECTANGLE
+                layout: layout_43O2DO
+                fills: fill_R2XBJU
+              - id: '10:69'
+                name: >-
+                  Saint Petersburg State University of Industrial Technologies
+                  and Design
+                type: TEXT
+                layout: layout_A593P6
+                text: >-
+                  Saint Petersburg State University of Industrial Technologies
+                  and Design
+                textStyle: style_0T9H7E
+                fills: fill_QM4Z2Z
+          - id: '34:8'
+            name: spsu
+            type: GROUP
+            layout: layout_PDJF7Y
+            borderRadius: 0px 0px 0px 0px
+            children:
+              - id: '10:65'
+                name: 工业设计专业
+                type: TEXT
+                layout: layout_0YGWGJ
+                text: 工业设计专业
+                textStyle: style_RP13RF
+                fills: fill_86540K
+              - id: '10:68'
+                name: 3D工业设计与工程专业
+                type: TEXT
+                layout: layout_41GLDJ
+                text: 3D工业设计与工程专业
+                textStyle: style_RP13RF
+                fills: fill_86540K
+              - id: '10:62'
+                name: 俄罗斯最佳创新教育项目
+                type: TEXT
+                layout: layout_EPQ3S7
+                text: 俄罗斯最佳创新教育项目
+                textStyle: style_OLQWVI
+                fills: fill_86540K
+              - id: '10:67'
+                name: 俄罗斯国家“2030优先计划”行业领导力发展战略教育培养项目
+                type: TEXT
+                layout: layout_KKS4DM
+                text: 俄罗斯国家“2030优先计划”行业领导力发展战略教育培养项目
+                textStyle: style_OLQWVI
+                fills: fill_86540K
+              - id: '34:7'
+                name: logo
+                type: GROUP
+                layout: layout_FY88S4
+                borderRadius: 0px 0px 0px 0px
+                children:
+                  - id: '10:60'
+                    name: 圣彼得堡国立工业技术与设计大学
+                    type: TEXT
+                    layout: layout_0YWKVD
+                    text: 圣彼得堡国立工业技术与设计大学
+                    textStyle: style_O4XM6G
+                    fills: fill_QM4Z2Z
+                  - id: '14:228'
+                    name: "ПРОМТЕХДИЗАЙН\LСанкт-Петербургский государственный университет\Lпромышленных технологий и дизайна"
+                    type: TEXT
+                    layout: layout_199B9S
+                    text: "ПРОМТЕХДИЗАЙН\LСанкт-Петербургский государственный университет\Lпромышленных технологий и дизайна"
+                    textStyle: style_ON0EU1
+                    fills: fill_QM4Z2Z
+      - id: '34:6'
+        name: suad
+        type: GROUP
+        layout: layout_5PNXCH
+        children:
+          - id: '10:78'
+            name: arrow
+            type: IMAGE-SVG
+            layout: layout_WRMZO0
+            strokes: stroke_OCFMSJ
+          - id: '10:66'
+            name: images
+            type: RECTANGLE
+            layout: layout_DD3LP3
+            fills: fill_NTN2B0
+          - id: '34:4'
+            name: en_title
+            type: GROUP
+            layout: layout_5YE4ES
+            children:
+              - id: '10:71'
+                name: Rectangle 10
+                type: RECTANGLE
+                layout: layout_76TG7C
+                fills: fill_R2XBJU
+              - id: '10:70'
+                name: Shandong University of Art and Design
+                type: TEXT
+                layout: layout_1N8TOW
+                text: Shandong University of Art and Design
+                textStyle: style_9UDFWB
+                fills: fill_NXOH0A
+          - id: '34:5'
+            name: suad intro
+            type: GROUP
+            layout: layout_UN5PFI
+            children:
+              - id: '10:61'
+                name: 国家级一流本科专业
+                type: TEXT
+                layout: layout_3L6PE7
+                text: 国家级一流本科专业
+                textStyle: style_ZKHNB9
+                fills: fill_86540K
+              - id: '10:63'
+                name: 工业设计专业
+                type: TEXT
+                layout: layout_5FFCO9
+                text: 工业设计专业
+                textStyle: style_RP13RF
+                fills: fill_86540K
+              - id: '10:76'
+                name: 软科全国排名第 7 名
+                type: TEXT
+                layout: layout_FYZCEF
+                text: 软科全国排名第 7 名
+                textStyle: style_ZKHNB9
+                fills: fill_86540K
+              - id: '10:75'
+                name: 设计学
+                type: TEXT
+                layout: layout_AJ8VB5
+                text: ' 设计学'
+                textStyle: style_RP13RF
+                fills: fill_86540K
+              - id: '14:226'
+                name: logo
+                type: IMAGE-SVG
+                layout: layout_B7VNOO
+                fills: fill_NXOH0A
+      - id: '34:2'
+        name: header
+        type: GROUP
+        layout: layout_5JMCFV
+        children:
+          - id: '7:5'
+            name: menu button
+            type: IMAGE-SVG
+            layout: layout_ADPIPI
+            borderRadius: 0px 0px 0px 0px
+          - id: '14:397'
+            name: logo
+            type: GROUP
+            layout: layout_MA2K6B
+            children:
+              - id: '11:94'
+                name: 山东工艺美术学院 俄罗斯圣彼得堡国立工业技术与设计大学 工业设计专业本科教育项目
+                type: TEXT
+                layout: layout_QVVL6O
+                text: |-
+                  山东工艺美术学院
+                  俄罗斯圣彼得堡国立工业技术与设计大学
+                  工业设计专业本科教育项目
+                textStyle: style_MAWFPN
+                fills: fill_86540K
+              - id: '14:233'
+                name: logo-spsu
+                type: IMAGE-SVG
+                layout: layout_TXBGYY
+                fills: fill_R2XBJU
+              - id: '11:93'
+                name: logo_suad
+                type: IMAGE-SVG
+                layout: layout_709GLO
+globalVars:
+  styles:
+    layout_DHQ6SW:
+      mode: none
+      sizing: {}
+      dimensions:
+        width: 1440
+        height: 6006
+    fill_R2XBJU:
+      - '#FFFFFF'
+    layout_68QTHN:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 5058
+      dimensions:
+        width: 1440
+        height: 948
+    layout_OHMZB1:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1440
+        height: 948
+    fill_0R0NNY:
+      - '#F3F3F3'
+    layout_U5I0O2:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1014
+        'y': 149
+      dimensions:
+        width: 320.32
+        height: 62
+    layout_SRKGH2:
+      mode: row
+      alignItems: center
+      gap: 13px
+      sizing:
+        horizontal: hug
+        vertical: hug
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+    layout_O4WE7F:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      dimensions:
+        width: 62.09
+        height: 62
+    fill_86540K:
+      - '#8A8A8A'
+    layout_1953GD:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      dimensions:
+        width: 245.23
+        height: 54.09
+    layout_DR3ZZK:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      position: absolute
+      locationRelativeToParent:
+        x: 29.59
+        'y': 10.17
+      dimensions:
+        width: 4.04
+        height: 21.35
+    layout_CV9GJX:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      position: absolute
+      locationRelativeToParent:
+        x: 1.11
+        'y': 1.09
+      dimensions:
+        width: 60.92
+        height: 59.82
+    layout_55UWJP:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      position: absolute
+      locationRelativeToParent:
+        x: 12.58
+        'y': 12.23
+      dimensions:
+        width: 37.98
+        height: 37.15
+    layout_4W54SN:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 134
+        'y': 3899
+      dimensions:
+        width: 1203
+        height: 707
+    layout_XHO5BI:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 596
+        'y': 0
+      dimensions:
+        width: 607
+        height: 158
+    style_QWIXG0:
+      fontFamily: Noto Serif SC
+      fontWeight: 200
+      fontSize: 128
+      lineHeight: 1em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    fill_MN2D1Q:
+      - '#CFCFCF'
+    layout_VANJI3:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 72
+      dimensions:
+        width: 814
+        height: 412
+    layout_7B2H8D:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20
+        'y': 38
+      dimensions:
+        width: 213
+        height: 32
+    style_HWSSAK:
+      fontFamily: Noto Sans SC
+      fontWeight: 400
+      fontSize: 32
+      lineHeight: 1em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_5IXABF:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20
+        'y': 141
+      dimensions:
+        width: 141
+        height: 32
+    layout_X96TUE:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20
+        'y': 239
+      dimensions:
+        width: 213
+        height: 32
+    layout_DSRE84:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20
+        'y': 342
+      dimensions:
+        width: 213
+        height: 32
+    layout_IWL99J:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 814
+        height: 0
+    stroke_MSIAP3:
+      colors:
+        - '#CFCFCF'
+      strokeWeight: 1px
+    layout_8G1SUA:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 110
+      dimensions:
+        width: 814
+        height: 0
+    layout_MU7GSQ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 207
+      dimensions:
+        width: 814
+        height: 0
+    layout_VW2XYL:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 307
+      dimensions:
+        width: 814
+        height: 0
+    layout_BD090L:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 412
+      dimensions:
+        width: 814
+        height: 0
+    layout_MJGXSQ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 596
+        'y': 279
+      dimensions:
+        width: 575
+        height: 428
+    fill_HXJSBB:
+      - type: IMAGE
+        imageRef: f4cdd67cbea3b463d611b39338046745bf21196e
+        scaleMode: FILL
+        objectFit: cover
+        isBackground: false
+        imageDownloadArguments:
+          needsCropping: false
+          requiresImageDimensions: false
+      - '#D9D9D9'
+    layout_MUR2EK:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20
+        'y': 562
+      dimensions:
+        width: 346
+        height: 30
+    layout_8MJDLU:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 346
+        height: 30
+    style_PI6ZLZ:
+      fontFamily: Noto Sans SC
+      fontWeight: 400
+      fontSize: 24
+      lineHeight: 1.2999999523162842em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_LFCT62:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 181
+        'y': 20
+      dimensions:
+        width: 63.82
+        height: 9
+    layout_A693Z6:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 154
+        'y': 4461
+      dimensions:
+        width: 346
+        height: 30
+    style_88Z422:
+      fontFamily: Noto Sans SC
+      fontWeight: 400
+      fontSize: 24
+      lineHeight: 1.2999999523162842em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_X4JJVI:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 335
+        'y': 4481
+      dimensions:
+        width: 63.82
+        height: 9
+    layout_1EMWSF:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 9
+      dimensions:
+        width: 63.82
+        height: 0
+    layout_X6PHSN:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 49.91
+        'y': 0
+      dimensions:
+        width: 13.91
+        height: 8.59
+    layout_AQP8PS:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 613
+        'y': 1206
+      dimensions:
+        width: 573
+        height: 522
+    fill_DKAHWZ:
+      - type: IMAGE
+        imageRef: 8634814fc3a118f1d26e8b80b12e87f5f6f3f94a
+        scaleMode: FILL
+        objectFit: cover
+        isBackground: false
+        imageDownloadArguments:
+          needsCropping: false
+          requiresImageDimensions: false
+    layout_UIR6PZ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 902
+        'y': 1537
+      dimensions:
+        width: 485
+        height: 94
+    layout_Z1QSVO:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 83
+        'y': 2203
+      dimensions:
+        width: 483
+        height: 48
+    style_85LT64:
+      fontFamily: Metal
+      fontWeight: 400
+      fontSize: 24
+      lineHeight: 1em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_8YKW2J:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 922
+        'y': 1551
+      dimensions:
+        width: 456
+        height: 72
+    style_WK7I60:
+      fontFamily: Metal
+      fontWeight: 400
+      fontSize: 36
+      lineHeight: 1em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    fill_CFK9YF:
+      - '#E68012'
+    layout_ZXLJ69:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 355
+        'y': 354
+      dimensions:
+        width: 1264
+        height: 670
+    fill_513UZB:
+      - type: IMAGE
+        imageRef: 2655334f977b20a4bff8bacdd7a49f69364c8e43
+        scaleMode: FILL
+        objectFit: cover
+        isBackground: false
+        imageDownloadArguments:
+          needsCropping: false
+          requiresImageDimensions: false
+    layout_7DOUD5:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 119
+        'y': 493
+      dimensions:
+        width: 710
+        height: 285
+    style_E23ZUE:
+      fontFamily: Metal
+      fontWeight: 400
+      fontSize: 96
+      lineHeight: 1em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    effect_V27P4D:
+      backdropFilter: blur(0px)
+    layout_2ZLMUD:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 426
+        'y': 1497
+      dimensions:
+        width: 161
+        height: 16
+    style_XQFYA6:
+      fontFamily: Noto Sans SC
+      fontWeight: 400
+      fontSize: 16
+      lineHeight: 1em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_JY7IUF:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 418
+        'y': 1422
+      dimensions:
+        width: 165
+        height: 16
+    layout_K3VRS5:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 675
+        'y': 3562
+      dimensions:
+        width: 348
+        height: 84
+    layout_2K72N6:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 667
+        'y': 1670
+      dimensions:
+        width: 52.5
+        height: 14
+    stroke_AIMC06:
+      colors:
+        - '#FFFFFF'
+      strokeWeight: 1px
+    layout_RMD641:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 727
+        'y': 2316
+      dimensions:
+        width: 52.5
+        height: 14
+    layout_XRL21I:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1014
+        'y': 5207
+      dimensions:
+        width: 320.32
+        height: 62
+    layout_0PM8SR:
+      mode: row
+      alignItems: center
+      gap: 13px
+      sizing:
+        horizontal: hug
+        vertical: hug
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+    layout_DFETS1:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      dimensions:
+        width: 62.09
+        height: 62
+    layout_0MZRHB:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      dimensions:
+        width: 245.23
+        height: 54.09
+    layout_WFB7XI:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      position: absolute
+      locationRelativeToParent:
+        x: 29.59
+        'y': 10.17
+      dimensions:
+        width: 4.04
+        height: 21.35
+    layout_7M54GG:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      position: absolute
+      locationRelativeToParent:
+        x: 1.11
+        'y': 1.09
+      dimensions:
+        width: 60.92
+        height: 59.82
+    layout_JVSV5T:
+      mode: none
+      sizing:
+        horizontal: fixed
+        vertical: fixed
+      position: absolute
+      locationRelativeToParent:
+        x: 12.58
+        'y': 12.23
+      dimensions:
+        width: 37.98
+        height: 37.15
+    layout_EMDHUS:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 350
+        'y': 1300
+      dimensions:
+        width: 237
+        height: 52
+    layout_AV6CYQ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 852
+        'y': 2111
+      dimensions:
+        width: 215
+        height: 24
+    style_54PXL8:
+      fontFamily: Noto Sans SC
+      fontWeight: 400
+      fontSize: 16
+      lineHeight: 1.4700000286102295em
+      letterSpacing: 13%
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_LBJESM:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 849
+        'y': 2204
+      dimensions:
+        width: 232
+        height: 72
+    layout_WPNFRX:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 849
+        'y': 1927
+      dimensions:
+        width: 502
+        height: 72
+    style_2IL1DJ:
+      fontFamily: Abhaya Libre SemiBold
+      fontWeight: 600
+      fontSize: 20
+      lineHeight: 1.2em
+      letterSpacing: '-4%'
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_2CG4WP:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 38
+        'y': 39
+      dimensions:
+        width: 770
+        height: 120
+    layout_MK187R:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 74
+        height: 74
+    layout_GHBFIR:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 34.79
+        'y': 12.95
+      dimensions:
+        width: 4.75
+        height: 25.11
+    layout_0HI00K:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1.3
+        'y': 2.28
+      dimensions:
+        width: 71.62
+        height: 70.33
+    layout_IY8VI4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 14.79
+        'y': 15.38
+      dimensions:
+        width: 44.65
+        height: 43.68
+    layout_0ZHIFQ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 194
+        'y': 0
+      dimensions:
+        width: 576
+        height: 120
+    style_UFHZXX:
+      fontFamily: Noto Sans SC
+      fontWeight: 300
+      fontSize: 32
+      lineHeight: 1.2599999904632568em
+      textAlignHorizontal: LEFT
+      textAlignVertical: TOP
+    layout_QVO871:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 88
+        'y': 1
+      dimensions:
+        width: 69
+        height: 72
+    layout_YPV2NS:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 69
+        height: 72
+    layout_21D8OT:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 5.99
+        'y': 21.08
+      dimensions:
+        width: 20.28
+        height: 7.72
+    layout_M3CNWK:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 20.28
+        height: 7.72
+    fill_NRYIYW:
+      - '#9B6704'
+    layout_PQ6S2O:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 5.72
+        'y': 22.4
+      dimensions:
+        width: 20.55
+        height: 8.6
+    layout_W9FZ1C:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 20.55
+        height: 8.6
+    layout_WYHYIE:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 42.76
+        'y': 21.08
+      dimensions:
+        width: 20.28
+        height: 7.72
+    layout_R8MGWC:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 42.76
+        'y': 22.4
+      dimensions:
+        width: 20.55
+        height: 8.6
+    layout_GISE1Z:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 26.68
+        'y': 11.52
+      dimensions:
+        width: 15.69
+        height: 7.55
+    layout_RV15GP:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 15.69
+        height: 7.55
+    layout_L69X7X:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 26.68
+        'y': 17.41
+      dimensions:
+        width: 15.69
+        height: 5.81
+    layout_VEZIIS:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 15.69
+        height: 5.81
+    layout_V3ES8P:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 38.45
+        'y': 22.28
+      dimensions:
+        width: 1.94
+        height: 2.47
+    layout_ZENJ0R:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1.94
+        height: 2.47
+    layout_GNLHZ5:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 28.66
+        'y': 47.86
+      dimensions:
+        width: 1.95
+        height: 0.8
+    layout_RKIIU3:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1.95
+        height: 0.8
+    layout_M4L089:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 28.66
+        'y': 49.05
+      dimensions:
+        width: 1.95
+        height: 0.77
+    layout_PI5RHW:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1.95
+        height: 0.77
+    layout_T9SVC2:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 38.45
+        'y': 49.05
+      dimensions:
+        width: 1.94
+        height: 0.77
+    layout_ZMW7RI:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1.94
+        height: 0.77
+    layout_U5XT90:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 38.45
+        'y': 47.86
+      dimensions:
+        width: 1.94
+        height: 0.8
+    layout_BYJIQ3:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1.94
+        height: 0.8
+    layout_FSPFU3:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 28.64
+        'y': 24.93
+      dimensions:
+        width: 1.96
+        height: 6.6
+    layout_TVZQ4V:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1.96
+        height: 6.6
+    layout_8B87XU:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 28.64
+        'y': 31.58
+      dimensions:
+        width: 1.96
+        height: 6.6
+    layout_S4SI15:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 38.45
+        'y': 24.94
+      dimensions:
+        width: 1.96
+        height: 6.6
+    layout_WTWXEK:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 38.45
+        'y': 31.58
+      dimensions:
+        width: 1.96
+        height: 6.6
+    layout_ETZINX:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 33.34
+        'y': 24.59
+      dimensions:
+        width: 2.33
+        height: 6.2
+    layout_B4X3YI:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 2.33
+        height: 6.2
+    layout_0HJWD2:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 33.34
+        'y': 31.24
+      dimensions:
+        width: 2.33
+        height: 6.2
+    layout_HUELZM:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 33.34
+        'y': 21.94
+      dimensions:
+        width: 2.33
+        height: 2.23
+    layout_ULPHCJ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 2.33
+        height: 2.23
+    layout_VBQATI:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 33.34
+        'y': 47.86
+      dimensions:
+        width: 2.33
+        height: 0.8
+    layout_TSXC1W:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 2.33
+        height: 0.8
+    layout_EISFNZ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 28.66
+        'y': 22.28
+      dimensions:
+        width: 1.95
+        height: 2.46
+    layout_0BMV6I:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 1.95
+        height: 2.46
+    layout_8G3RD4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 33.34
+        'y': 49.05
+      dimensions:
+        width: 2.33
+        height: 0.77
+    layout_M187W8:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 2.33
+        height: 0.77
+    layout_HPCS2X:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 6.63
+        'y': 21.99
+      dimensions:
+        width: 55.78
+        height: 29.79
+    layout_YZ5MX2:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 55.78
+        height: 29.79
+    layout_7Y1AKV:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 8.62
+        'y': 59.15
+      dimensions:
+        width: 3.67
+        height: 3.33
+    layout_MHS7ZR:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 3.67
+        height: 3.33
+    layout_FZT2GY:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 8.64
+        'y': 59.15
+      dimensions:
+        width: 51.72
+        height: 12.85
+    layout_5HNC1X:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 51.72
+        height: 12.85
+    fill_1ZZ55L:
+      - '#0072BC'
+    layout_XJVWS1:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 69
+        height: 62.28
+    fill_AZYHYP:
+      - '#447FC1'
+    layout_BC4U4G:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 56.69
+        'y': 59.15
+      dimensions:
+        width: 3.67
+        height: 3.33
+    layout_LLNW0Y:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 22.76
+        'y': 55.57
+      dimensions:
+        width: 23.59
+        height: 6.28
+    layout_TYRF7U:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 2.44
+        height: 5.25
+    fill_B0WJ9L:
+      - '#6B4500'
+    layout_RO7JBR:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 3.24
+        'y': 0.1
+      dimensions:
+        width: 2.32
+        height: 5.06
+    layout_UPSXWV:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 6.5
+        'y': 0.1
+      dimensions:
+        width: 2.11
+        height: 5.13
+    layout_0SWOTT:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 9.55
+        'y': 0.1
+      dimensions:
+        width: 2.12
+        height: 5.05
+    layout_JEPNW5:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 12.07
+        'y': 0.1
+      dimensions:
+        width: 2.51
+        height: 5.15
+    layout_HAVI2O:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 15.15
+        'y': 0.1
+      dimensions:
+        width: 2.32
+        height: 5.06
+    layout_2116NT:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 18.13
+        'y': 0.1
+      dimensions:
+        width: 2.14
+        height: 5.06
+    layout_HI9032:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20.27
+        'y': 0.1
+      dimensions:
+        width: 3.32
+        height: 6.19
+    layout_J6NRVN:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1.73
+        'y': 1.88
+      dimensions:
+        width: 65.55
+        height: 54.78
+    layout_WW8NHG:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 8.18
+        'y': 52.3
+      dimensions:
+        width: 2.52
+        height: 2.4
+    layout_4MUSZH:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 7.04
+        'y': 50.74
+      dimensions:
+        width: 2.77
+        height: 2.51
+    layout_X0KGD9:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 5.69
+        'y': 49.38
+      dimensions:
+        width: 3.02
+        height: 2.66
+    layout_P5SK7Y:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 4.55
+        'y': 47.71
+      dimensions:
+        width: 3.08
+        height: 2.65
+    layout_VVD4ZK:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 3.76
+        'y': 46.8
+      dimensions:
+        width: 2.83
+        height: 2.05
+    layout_RUETMH:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 4.63
+        'y': 45.96
+      dimensions:
+        width: 0.65
+        height: 0.85
+    layout_QKBDV4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 2.49
+        'y': 43.99
+      dimensions:
+        width: 3.07
+        height: 2.29
+    layout_5S06LK:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1.82
+        'y': 42.33
+      dimensions:
+        width: 3
+        height: 2.07
+    layout_XV97Y9:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1.31
+        'y': 41.33
+      dimensions:
+        width: 2.9
+        height: 1.59
+    layout_AAL6JK:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.88
+        'y': 39.43
+      dimensions:
+        width: 2.98
+        height: 1.83
+    layout_GF7J4D:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.61
+        'y': 38.08
+      dimensions:
+        width: 2.88
+        height: 1.52
+    layout_QQGPXU:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.23
+        'y': 36.05
+      dimensions:
+        width: 2.93
+        height: 1.63
+    layout_176BQI:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.06
+        'y': 34.58
+      dimensions:
+        width: 2.93
+        height: 1.38
+    layout_AGJUFM:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.01
+        'y': 32.7
+      dimensions:
+        width: 2.81
+        height: 1.38
+    layout_L6GXTF:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 30.98
+      dimensions:
+        width: 2.81
+        height: 1.25
+    layout_HKUKOG:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.06
+        'y': 29.23
+      dimensions:
+        width: 2.9
+        height: 1.44
+    layout_R64K89:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.25
+        'y': 27.22
+      dimensions:
+        width: 2.96
+        height: 1.71
+    layout_PBQE9L:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.55
+        'y': 25.28
+      dimensions:
+        width: 3.01
+        height: 1.88
+    layout_8X6417:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0.37
+        'y': 23.13
+      dimensions:
+        width: 3.69
+        height: 2.12
+    layout_HD5LLB:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1.93
+        'y': 20.43
+      dimensions:
+        width: 2.76
+        height: 2.08
+    layout_DR1K6F:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 2.68
+        'y': 18.98
+      dimensions:
+        width: 2.8
+        height: 1.94
+    layout_9BTF3E:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 3.56
+        'y': 17.14
+      dimensions:
+        width: 2.75
+        height: 2.05
+    layout_3ES7S4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 4.2
+        'y': 15.4
+      dimensions:
+        width: 2.69
+        height: 2.55
+    layout_GP0LSO:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 5.26
+        'y': 13.91
+      dimensions:
+        width: 3.6
+        height: 3.24
+    layout_WEXEJ3:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 6.53
+        'y': 12.61
+      dimensions:
+        width: 2.81
+        height: 2.44
+    layout_5QJHWT:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 7.48
+        'y': 11.05
+      dimensions:
+        width: 2.39
+        height: 2.6
+    layout_TN1KUP:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 8.97
+        'y': 9.66
+      dimensions:
+        width: 2.48
+        height: 2.44
+    layout_BDFMRG:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 9.98
+        'y': 8.33
+      dimensions:
+        width: 2.49
+        height: 2.59
+    layout_DDT325:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 11.27
+        'y': 7.35
+      dimensions:
+        width: 2.56
+        height: 2.75
+    layout_DXIEH3:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 12.82
+        'y': 6.04
+      dimensions:
+        width: 2.61
+        height: 2.9
+    layout_523SJW:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 14.22
+        'y': 4.98
+      dimensions:
+        width: 2.6
+        height: 3.03
+    layout_E15NB3:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 15.95
+        'y': 3.94
+      dimensions:
+        width: 2.5
+        height: 3.06
+    layout_9EY3E4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 17.77
+        'y': 2.75
+      dimensions:
+        width: 2.9
+        height: 3.33
+    layout_KTC6E0:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20.1
+        'y': 1.35
+      dimensions:
+        width: 2.38
+        height: 3.7
+    layout_KEDCNZ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 22.92
+        'y': 1.08
+      dimensions:
+        width: 1.48
+        height: 3.06
+    layout_L25L9G:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 24.76
+        'y': 0.67
+      dimensions:
+        width: 1.87
+        height: 3.01
+    layout_0JKO11:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 26.78
+        'y': 0.31
+      dimensions:
+        width: 1.77
+        height: 2.97
+    layout_N8YG5F:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 28.88
+        'y': 0.15
+      dimensions:
+        width: 1.54
+        height: 2.84
+    layout_VIUT1P:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 30.87
+        'y': 0
+      dimensions:
+        width: 1.28
+        height: 2.83
+    layout_BAH0VS:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 32.56
+        'y': 0
+      dimensions:
+        width: 1.39
+        height: 2.8
+    layout_ZQKS1B:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 34.36
+        'y': 0.04
+      dimensions:
+        width: 1.44
+        height: 2.9
+    layout_ZXQ8G5:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 36.11
+        'y': 0.23
+      dimensions:
+        width: 1.71
+        height: 2.95
+    layout_4AAZTA:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 38.22
+        'y': 0.5
+      dimensions:
+        width: 1.32
+        height: 2.89
+    layout_QIL37P:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 39.41
+        'y': 0.86
+      dimensions:
+        width: 1.75
+        height: 2.99
+    layout_35H5J4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 41.16
+        'y': 1.25
+      dimensions:
+        width: 1.57
+        height: 2.9
+    layout_K4L9QE:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 43.17
+        'y': 2.11
+      dimensions:
+        width: 2.23
+        height: 3.07
+    layout_EAQ5ZB:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 44.91
+        'y': 2.9
+      dimensions:
+        width: 2.22
+        height: 2.7
+    layout_4UNHJC:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 46.71
+        'y': 3.92
+      dimensions:
+        width: 2.08
+        height: 2.74
+    layout_KD82O4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 48.15
+        'y': 4.77
+      dimensions:
+        width: 2.97
+        height: 3.28
+    layout_EFCK7L:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 50.09
+        'y': 6.19
+      dimensions:
+        width: 3.2
+        height: 3.36
+    layout_N2DTMQ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 52.04
+        'y': 7.87
+      dimensions:
+        width: 3.42
+        height: 3.46
+    layout_RXE42Y:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 53.82
+        'y': 9.95
+      dimensions:
+        width: 3.09
+        height: 2.75
+    layout_ZUUIAS:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 55.27
+        'y': 11.38
+      dimensions:
+        width: 2.86
+        height: 2.69
+    layout_FXZ2JJ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 56.26
+        'y': 12.71
+      dimensions:
+        width: 3.01
+        height: 2.69
+    layout_H5AWRT:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 57.36
+        'y': 14.38
+      dimensions:
+        width: 3.04
+        height: 2.59
+    layout_CUQHOZ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 58.37
+        'y': 16.14
+      dimensions:
+        width: 3.35
+        height: 2.99
+    layout_14KTEV:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 59.44
+        'y': 18.32
+      dimensions:
+        width: 3.1
+        height: 2.38
+    layout_RNGCSN:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 60.57
+        'y': 20.75
+      dimensions:
+        width: 2.9
+        height: 1.71
+    layout_GWAJD5:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 60.98
+        'y': 22.38
+      dimensions:
+        width: 2.99
+        height: 1.95
+    layout_2GP95M:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 61.39
+        'y': 23.91
+      dimensions:
+        width: 3.04
+        height: 1.97
+    layout_ZFA6DY:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 61.81
+        'y': 25.73
+      dimensions:
+        width: 2.99
+        height: 1.79
+    layout_2XCRL9:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 62.17
+        'y': 27.81
+      dimensions:
+        width: 2.9
+        height: 1.5
+    layout_1HKMRQ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 62.35
+        'y': 29.68
+      dimensions:
+        width: 2.9
+        height: 1.56
+    layout_2SXB73:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 62.43
+        'y': 31.78
+      dimensions:
+        width: 2.9
+        height: 1.36
+    layout_MI7NBH:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 62.44
+        'y': 33.73
+      dimensions:
+        width: 2.81
+        height: 1.31
+    layout_WO9UD2:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 62.22
+        'y': 35.29
+      dimensions:
+        width: 2.93
+        height: 1.64
+    layout_ZZ7PKB:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 61.89
+        'y': 37.22
+      dimensions:
+        width: 3.65
+        height: 1.82
+    layout_6U3N1M:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 61.19
+        'y': 40.03
+      dimensions:
+        width: 3.06
+        height: 2.05
+    layout_ELJ5ZN:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 59.55
+        'y': 42.3
+      dimensions:
+        width: 3.68
+        height: 2.74
+    layout_3ZLBSP:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 59.4
+        'y': 44.61
+      dimensions:
+        width: 3.1
+        height: 2.4
+    layout_3EEFHR:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 58.69
+        'y': 46.48
+      dimensions:
+        width: 2.75
+        height: 2.13
+    layout_WQPSPQ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 57.6
+        'y': 47.79
+      dimensions:
+        width: 2.89
+        height: 2.28
+    layout_C7159Z:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 56.6
+        'y': 49.29
+      dimensions:
+        width: 3.55
+        height: 3.02
+    layout_O34N3C:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 55.42
+        'y': 50.88
+      dimensions:
+        width: 2.98
+        height: 2.75
+    layout_1M16KF:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 54.2
+        'y': 52.2
+      dimensions:
+        width: 2.72
+        height: 2.58
+    layout_3RK0N4:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 14.93
+        'y': 61.7
+      dimensions:
+        width: 39.13
+        height: 8.63
+    layout_TVDF1H:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 0
+        'y': 0
+      dimensions:
+        width: 2.22
+        height: 2.76
+    layout_X4C5UH:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1.11
+        'y': 0.87
+      dimensions:
+        width: 2.38
+        height: 2.6
+    layout_AMVLQ1:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 2.55
+        'y': 1.85
+      dimensions:
+        width: 2.16
+        height: 2.92
+    layout_WTOQBB:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 3.86
+        'y': 2.62
+      dimensions:
+        width: 2.89
+        height: 3.67
+    layout_ML50AL:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 6.32
+        'y': 3.34
+      dimensions:
+        width: 2.27
+        height: 3.09
+    layout_Q1BFCL:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 8.3
+        'y': 4.03
+      dimensions:
+        width: 2.08
+        height: 3.71
+    layout_Q41CEL:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 10.28
+        'y': 4.6
+      dimensions:
+        width: 2
+        height: 3.04
+    layout_HVHR32:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 12.32
+        'y': 5.06
+      dimensions:
+        width: 1.85
+        height: 3
+    layout_PCZQXB:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 15.38
+        'y': 5.54
+      dimensions:
+        width: 1.63
+        height: 2.92
+    layout_RCWCGJ:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 18.44
+        'y': 5.73
+      dimensions:
+        width: 1.37
+        height: 2.9
+    layout_BN8TK8:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 20.08
+        'y': 5.75
+      dimensions:
+        width: 1.19
+        height: 2.82
+    layout_RNRNCH:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 21.64
+        'y': 5.68
+      dimensions:
+        width: 1.37
+        height: 2.86
+    layout_TPTBDN:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 23.19
+        'y': 5.45
+      dimensions:
+        width: 1.61
+        height: 2.92
+    layout_3MTYCC:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 25.03
+        'y': 5.11
+      dimensions:
+        width: 1.84
+        height: 2.99
+    layout_A2J6RF:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 27.06
+        'y': 4.66
+      dimensions:
+        width: 1.81
+        height: 3.08
+    layout_26N5TS:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 28.77
+        'y': 4.38
+      dimensions:
+        width: 1.93
+        height: 2.79
+    layout_2XR54S:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 30.54
+        'y': 3.48
+      dimensions:
+        width: 2.19
+        height: 3.07
+    layout_MAPQSI:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 32.46
+        'y': 2.87
+      dimensions:
+        width: 1.95
+        height: 2.8
+    layout_O3SYWB:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 34.16
+        'y': 2.05
+      dimensions:
+        width: 2.04
+        height: 2.75
+    layout_PHH809:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 35.37
+        'y': 1.16
+      dimensions:
+        width: 2.09
+        height: 2.81
+    layout_KRLNPK:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 36.74
+        'y': 0.72
+      dimensions:
+        width: 2.4
+        height: 2.57
+    layout_WTSN6G:
+      mode: none
+      sizing: {}
+      locationRelativeToParent:
+        x: 1141
+        'y': 3387
+      dimensions:
+        width: 357
+        height: 104

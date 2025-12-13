@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>山东工艺美术学院 - 合作办学</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Using Playfair Display as a fallback for 'Metal' if available, and Noto Sans/Serif SC -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <header class="site-header main-grid">
+
+        <div class="logo-container">
+            <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
+                <img src="assets/images/logo-left.svg" alt="返回首页" class="header-logo-left">
+            </a>
+            <a href="index.htm" target="_blank" rel="noopener noreferrer" class="logo-link" aria-label="返回首页">
+                <img src="assets/images/logo-right.svg" alt="返回首页" class="header-logo-right">
+            </a>
+        </div>
+
+        <div class="header-text">
+            <p class="cn-name">山东工艺美术学院</p>
+            <p class="ru-name">俄罗斯圣彼得堡国立工业技术与设计大学</p>
+            <p class="program-name">工业设计专业本科教育项目</p>
+        </div>
+
+
+        <nav id="primary-menu" class="primary-menu">
+            <ul>
+                <li><a href="subpage.html">项目介绍</a></li>
+                <li><a href="syllabus.html">课程设置</a></li>
+                <li><a href="lecture.html">学术讲座</a></li>
+                <li><a href="news-list.html">新闻活动</a></li>
+
+                <li><a href="#">联系我们</a></li>
+            </ul>
+        </nav>
+
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+            <img src="assets/images/menu.svg" alt="Menu" class="nav-icon">
+        </button>
+
+
+
+    </header>
+
+    <main>
+        <!-- Section 1: Hero -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="line-1">Design Beyond Borders</span>
+
+                </h1>
+                <div class="hero-arrow">
+                    <svg width="156" height="22" viewBox="0 0 156 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 21.5H156" stroke="#414141" />
+                        <path d="M122 0.5L155.5 21L122 41.5" stroke="#414141" />
+                    </svg>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <video autoplay loop muted playsinline class="hero-image" poster="assets/images/hero.png" id="hero-video">
+                    <source src="assets/hero.mp4" type="video/mp4">
+                    您的浏览器不支持 HTML5 视频。
+                </video>
+                <button id="video-control" class="video-control-btn" aria-label="Pause Video">
+                    <svg class="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                    <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display: none;">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 2 & 3: Schools Section (Merged) -->
+        <section class="schools-section">
+            <div class="schools-row main-grid">
+                <div class="sdada-text">
+                    <img src="assets/images/logo-suad.svg" alt="SDADA Logo">
+                    <div class="details details-block">
+                        <p class="highlight">设计学</p>
+                        <p>软科学科排名全国第 7 名</p>
+                        <p class="highlight">工业设计专业</p>
+                        <p>国家一流本科专业</p>
+                    </div>
+                </div>
+                <div class="sdada-image-wrapper">
+                    <div class="image-slider" data-autoplay="3000">
+                        <div class="slider-wrapper">
+                            <img src="assets/images/sdada-images-2.jpg" alt="SDADA Campus 1">
+                            <img src="assets/images/sdada-images-3.jpg" alt="SDADA Campus 2">
+                            <img src="assets/images/sdada-images-4.jpg" alt="SDADA Campus 3">
+                            <img src="assets/images/sdada-images-5.jpg" alt="SDADA Campus 4">
+                        </div>
+                        <div class="slider-controls">
+                            <button class="slider-btn prev" aria-label="Previous">‹</button>
+                            <button class="slider-btn next" aria-label="Next">›</button>
+                        </div>
+                    </div>
+                    <div class="en-name-tag">
+                        <span class="decorative-text">Shandong University of<br>Art and Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="schools-row main-grid">
+                <div class="spbsuitd-image-wrapper">
+                    <div class="image-slider" data-autoplay="3000">
+                        <div class="slider-wrapper">
+                            <img src="assets/images/spbsu-images-2.jpg" alt="SPbSUITD Building 1">
+                            <img src="assets/images/spbsu-images-3.jpg" alt="SPbSUITD Building 2">
+                            <img src="assets/images/spbsu-images-4.jpg" alt="SPbSUITD Building 3">
+                            <img src="assets/images/spbsu-images.jpg" alt="SPbSUITD Building 4">
+                        </div>
+                        <div class="slider-controls">
+                            <button class="slider-btn prev" aria-label="Previous">‹</button>
+                            <button class="slider-btn next" aria-label="Next">›</button>
+                        </div>
+                    </div>
+                    <div class="en-name-tag">
+                        <span class="decorative-text-ru">Saint Petersburg State University of<br>Industrial Technologies
+                            and Design</span>
+                    </div>
+                </div>
+                <div class="spbsuitd-text">
+                    <h3 class="ru-title">ПРОМТЕХДИЗАЙН Санкт-Петербургский государственный университет промышленных
+                        технологий и дизайна</h3>
+                    <p class="cn-subtitle">圣彼得堡国立工业技术与设计大学</p>
+                    <div class="details details-block">
+                        <p class="highlight">工业设计专业</p>
+                        <p>俄罗斯最佳创新教育项目</p>
+                        <p class="highlight">3D工业设计与工程专业</p>
+                        <p>俄罗斯国家“2030优先计划”</br>行业领导力发展战略教育培养项目</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Academic Lectures -->
+        <section class="academic-lectures">
+            <div class="container relative">
+                <h2 class="section-bg-title">学术讲座</h2>
+                <div class="lectures-carousel-wrapper">
+                    <div class="lectures-carousel">
+                        <div class="lectures-track">
+                            <article class="lecture-card">
+                                <div class="card-image">
+                                    <img src="assets/images/rect3.png" alt="Winter Sports">
+                                    <span class="tag">主题一 Topic 1</span>
+                                </div>
+                                <div class="card-content">
+                                    <h3>沉浸界面：AI 与交互设计的新范式</h3>
+                                </div>
+                            </article>
+                            <article class="lecture-card">
+                                <div class="card-image">
+                                    <img src="assets/images/rect4.png" alt="Washington DC">
+                                    <span class="tag">主题二 Topic 2</span>
+                                </div>
+                                <div class="card-content">
+                                    <h3>用户研究的进阶：我们到底忽略了什么？</h3>
+                                </div>
+                            </article>
+                            <article class="lecture-card">
+                                <div class="card-image">
+                                    <img src="assets/images/rect5.png" alt="Abstract Art">
+                                    <span class="tag">主题三 Topic 3</span>
+                                </div>
+                                <div class="card-content">
+                                    <h3>重塑思维：设计在未来的核心方法</h3>
+                                </div>
+                            </article>
+                            <!-- Added more lectures for carousel -->
+                            <article class="lecture-card">
+                                <div class="card-image">
+                                    <img src="assets/images/rect3.png" alt="Design Ethics">
+                                    <span class="tag">主题四 Topic 4</span>
+                                </div>
+                                <div class="card-content">
+                                    <h3>设计伦理：数字时代的责任与边界</h3>
+                                </div>
+                            </article>
+                            <article class="lecture-card">
+                                <div class="card-image">
+                                    <img src="assets/images/rect4.png" alt="Sustainable Design">
+                                    <span class="tag">主题五 Topic 5</span>
+                                </div>
+                                <div class="card-content">
+                                    <h3>可持续设计：从理念到实践的跨越</h3>
+                                </div>
+                            </article>
+                            <article class="lecture-card">
+                                <div class="card-image">
+                                    <img src="assets/images/rect5.png" alt="Future Mobility">
+                                    <span class="tag">主题六 Topic 6</span>
+                                </div>
+                                <div class="card-content">
+                                    <h3>未来出行：重新定义移动生活空间</h3>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="lectures-controls">
+                        <button class="carousel-btn prev" aria-label="Previous lectures">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="carousel-btn next" aria-label="Next lectures">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Core Courses -->
+        <section class="core-courses">
+            <div class="container relative">
+                <div class="courses-layout main-grid">
+                    <h2 class="section-bg-title right-align">核心课程</h2>
+                    <div class="courses-image">
+                        <!-- Images will be dynamically managed or pre-inserted here -->
+                        <img src="assets/images/course_side.png" alt="Course Preview" class="active">
+                        <img src="assets/images/rect3.png" alt="Course Preview">
+                        <img src="assets/images/rect4.png" alt="Course Preview">
+                        <img src="assets/images/rect5.png" alt="Course Preview">
+                    </div>
+                    <div class="courses-list">
+                        <div class="course-item" data-image="assets/images/course_side.png" tabindex="0">
+                            <h3>产品设计方法</h3>
+
+                        </div>
+                        <div class="course-item" data-image="assets/images/rect3.png" tabindex="0">
+                            <h3>交互设计</h3>
+
+                        </div>
+                        <div class="course-item" data-image="assets/images/rect4.png" tabindex="0">
+                            <h3>服务设计方法</h3>
+
+                        </div>
+                        <div class="course-item" data-image="assets/images/rect5.png" tabindex="0">
+                            <h3>智能产品设计</h3>
+
+                        </div>
+                        <a href="#" class="view-all">查看所有课程 ↗</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer main-grid">
+        <div class="footer-logo">
+            <img src="assets/images/logo-suad.svg" alt="University Logo">
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="scripts/background.js"></script>
+</body>
+
+</html>
