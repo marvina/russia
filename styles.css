@@ -454,7 +454,6 @@ main> :first-child {
 
 /* --- Header --- */
 .site-header {
-    min-height: 120px;
     padding-top: 20px;
     position: relative;
     z-index: var(--z-header);
@@ -500,7 +499,7 @@ main> :first-child {
 }
 
 .header-text p {
-    font-size: var(--text-xl);
+    font-size: var(--text-lg);
     color: var(--text-secondary);
     line-height: 1.26;
     font-weight: 300;
@@ -508,8 +507,12 @@ main> :first-child {
 
 .primary-menu ul {
     display: flex;
+    flex-direction: column;
     list-style: none;
-    gap: 40px;
+    gap: 20px;
+    padding-top: 64px;
+    padding-bottom: 64px;
+    align-items: center;
 }
 
 .primary-menu a {
@@ -521,8 +524,22 @@ main> :first-child {
 }
 
 .primary-menu {
-    grid-column: 11 / 13;
-    justify-self: end;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    z-index: var(--z-menu);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out;
+    opacity: 0;
+}
+
+.primary-menu.open {
+    max-height: 500px;
+    opacity: 1;
 }
 
 .primary-menu a:hover {
@@ -530,23 +547,29 @@ main> :first-child {
 }
 
 .nav-toggle {
-    display: none;
+    display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    width: 64px;
-    height: 24px;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    height: auto;
     background: none;
     border: none;
     cursor: pointer;
     padding: 0;
-    grid-column: 12;
-    justify-self: end;
 }
 
-.nav-toggle .line {
-    width: 64px;
-    height: 1px;
-    background-color: var(--text-primary);
+.nav-toggle .nav-icon {
+    display: block;
+}
+
+@media (min-width: 810px) {
+    .primary-menu ul {
+        flex-direction: row;
+        justify-content: flex-end;
+        padding-right: var(--container-padding);
+        gap: 40px;
+    }
 }
 
 /* Header Responsive */
@@ -587,31 +610,7 @@ main> :first-child {
         padding-top: 4px;
     }
 
-    .nav-toggle {
-        display: flex;
-        margin-top: 13px;
-    }
-
-    .primary-menu {
-        display: none;
-        position: absolute;
-        top: 80px;
-        left: 0;
-        width: 100%;
-        background: white;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-        z-index: var(--z-menu);
-    }
-
-    .primary-menu.open {
-        display: block;
-    }
-
-    .primary-menu ul {
-        flex-direction: column;
-        gap: 20px;
-        padding: 20px;
-    }
+    /* .nav-toggle and .primary-menu styles are now global */
 }
 
 @media (max-width: 809px) {
@@ -623,14 +622,18 @@ main> :first-child {
 /* --- Hero Section --- */
 .hero-section {
     position: relative;
-    height: calc(100vh - var(--header-height));
+    /* Ensure it takes full viewport height initially */
+    height: 100vh;
+    height: 100dvh;
     min-height: 500px;
     align-items: center;
     margin: 0;
+    /* Remove padding to allow full bleed if needed, or handle in children */
     padding-top: 0;
     overflow: hidden;
     display: grid;
     width: 100%;
+    /* Keep grid padding but we will override for expanded video */
     padding-left: var(--container-padding);
     padding-right: var(--container-padding);
     grid-template-columns: repeat(12, 1fr);
@@ -641,10 +644,24 @@ main> :first-child {
     grid-column: 4 / 13;
     grid-row: 1 / 2;
     position: relative;
+    /* Force height to cover parent grid height completely */
     height: 100%;
+    min-height: 100%; 
     z-index: 1;
+    /* Initial state: compensates for container padding on the right to touch edge? 
+       Grid col 13 ends at content edge. 
+       To touch screen edge, we need to extend by padding-right.
+    */
     margin-right: calc(-1 * var(--container-padding));
     width: calc(100% + var(--container-padding));
+    
+    transform-origin: right center;
+    will-change: width, margin-left, transform;
+}
+
+.hero-image-wrapper.expanded {
+    /* These styles will be handled by JS/inline styles for smooth scroll interpolation, 
+       but we define the target state here for reference or fallback */
 }
 
 .hero-image {
@@ -652,6 +669,34 @@ main> :first-child {
     height: 100%;
     object-fit: cover;
     object-position: bottom center;
+}
+
+.hero-section--fullbleed {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.hero-section--fullbleed .hero-image-wrapper {
+    margin-right: 0;
+    width: 100%;
+}
+
+.hero-video--fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    margin: 0 !important;
+    z-index: var(--z-content);
+}
+
+.hero-video--fadeout {
+    opacity: 0;
+    transition: opacity 600ms ease;
+    pointer-events: none;
 }
 
 .video-control-btn {
@@ -681,7 +726,6 @@ main> :first-child {
     grid-row: 1 / 2;
     position: relative;
     z-index: 2;
-    max-width: 800px;
 }
 
 .hero-title {
@@ -700,7 +744,7 @@ main> :first-child {
 
 @media (min-width: 1200px) {
     .hero-content {
-        grid-column: 2 / 9;
+        grid-column: 2 / 8;
         top: -120px;
     }
 
@@ -915,6 +959,57 @@ main> :first-child {
 
 .schools-row .details {
     padding-top: var(--spacing-xs);
+}
+
+/* --- Animation Utilities --- */
+
+/* Generic Scroll Animation */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 2s ease-out, transform 2s ease-out;
+    will-change: opacity, transform;
+}
+
+.animate-on-scroll.in-view {
+    opacity: 1;
+    transform: translateY(10px);
+}
+
+/* Generic Staggered Fade-In Animation */
+.stagger-fade-in > * {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: opacity, transform;
+}
+
+/* Visible State */
+.stagger-fade-in.in-view > * {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered Delays (up to 10 children) */
+.stagger-fade-in.in-view > *:nth-child(1) { transition-delay: 0.1s; }
+.stagger-fade-in.in-view > *:nth-child(2) { transition-delay: 0.2s; }
+.stagger-fade-in.in-view > *:nth-child(3) { transition-delay: 0.3s; }
+.stagger-fade-in.in-view > *:nth-child(4) { transition-delay: 0.4s; }
+.stagger-fade-in.in-view > *:nth-child(5) { transition-delay: 0.5s; }
+.stagger-fade-in.in-view > *:nth-child(6) { transition-delay: 0.6s; }
+.stagger-fade-in.in-view > *:nth-child(7) { transition-delay: 0.7s; }
+.stagger-fade-in.in-view > *:nth-child(8) { transition-delay: 0.8s; }
+.stagger-fade-in.in-view > *:nth-child(9) { transition-delay: 0.9s; }
+.stagger-fade-in.in-view > *:nth-child(10) { transition-delay: 1.0s; }
+
+/* Prefers Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .stagger-fade-in > * {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
 
 /* Schools Responsive */
@@ -2000,7 +2095,7 @@ main> :first-child {
     grid-column: 11 / 13;
     justify-self: end;
     align-items: center;
-    gap: 20px;
+    gap: 32px;
     margin-top: 13px;
 }
 
@@ -2167,6 +2262,11 @@ a {
     .news-list-item .news-title {
         font-size: 18px;
     }
+}
+
+/* Parallax Optimization */
+[data-parallax-speed] {
+    /* Optional: Ensure z-index layering if needed */
 }
 
 /* Dynamic Masonry for News List */

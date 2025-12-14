@@ -52,6 +52,44 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
+document.addEventListener('DOMContentLoaded', function () {
+  var toggles = document.querySelectorAll('.nav-toggle');
+  var menu = document.getElementById('primary-menu');
+  if (!toggles || toggles.length === 0 || !menu) return;
+
+  function showMenu() {
+    menu.classList.add('open');
+    toggles.forEach(btn => btn.setAttribute('aria-expanded', 'true'));
+  }
+
+  function hideMenu() {
+    menu.classList.remove('open');
+    toggles.forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+  }
+
+  toggles.forEach(function (btn) {
+    btn.addEventListener('mouseenter', showMenu);
+    btn.addEventListener('mouseleave', function(e) {
+       // Give a small delay or check if moving to menu
+       setTimeout(function() {
+         if (!menu.matches(':hover') && !btn.matches(':hover')) {
+           hideMenu();
+         }
+       }, 100);
+    });
+  });
+
+  menu.addEventListener('mouseleave', function() {
+    setTimeout(function() {
+      // Check if any toggle is hovered
+      var isToggleHovered = Array.from(toggles).some(btn => btn.matches(':hover'));
+      if (!isToggleHovered) {
+        hideMenu();
+      }
+    }, 100);
+  });
+});
+
 document.addEventListener('DOMContentLoaded', function() {
     var video = document.getElementById('hero-video');
     var controlBtn = document.getElementById('video-control');

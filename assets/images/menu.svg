@@ -1,5 +1,1 @@
-<svg width="64" height="25" viewBox="0 0 64 25" fill="none" xmlns="http://www.w3.org/2000/svg">
-<line y1="0.5" x2="64" y2="0.5" stroke="#414141"/>
-<line y1="12.5" x2="64" y2="12.5" stroke="#414141"/>
-<line y1="24.5" x2="64" y2="24.5" stroke="#414141"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" version="1.1" width="64" height="26" viewBox="0 0 64 26"><g><g><line x1="0" y1="0.5" x2="64" y2="0.5" fill-opacity="0" stroke-opacity="1" stroke="#414141" fill="none" stroke-width="1"/></g><g><line x1="0" y1="12.5" x2="64" y2="12.5" fill-opacity="0" stroke-opacity="1" stroke="#414141" fill="none" stroke-width="1"/></g><g><line x1="0" y1="24.5" x2="64" y2="24.5" fill-opacity="0" stroke-opacity="1" stroke="#414141" fill="none" stroke-width="1"/></g></g></svg>

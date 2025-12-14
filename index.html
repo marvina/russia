@@ -45,9 +45,14 @@
             </ul>
         </nav>
 
-        <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
-            <img src="assets/images/menu.svg" alt="Menu" class="nav-icon">
-        </button>
+        <div class="header-actions">
+            <button class="search-btn" aria-label="Search">
+                <img src="assets/images/search.svg" alt="Search">
+            </button>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+                <img src="assets/images/menu.svg" alt="Menu" class="nav-icon">
+            </button>
+        </div>
 
 
 
@@ -87,16 +92,16 @@
         <!-- Section 2 & 3: Schools Section (Merged) -->
         <section class="schools-section">
             <div class="schools-row main-grid">
-                <div class="sdada-text">
+                <div class="sdada-text animate-on-scroll">
                     <img src="assets/images/logo-suad.svg" alt="SDADA Logo">
-                    <div class="details details-block">
+                    <div class="details details-block stagger-fade-in">
                         <p class="highlight">设计学</p>
                         <p>软科学科排名全国第 7 名</p>
                         <p class="highlight">工业设计专业</p>
                         <p>国家一流本科专业</p>
                     </div>
                 </div>
-                <div class="sdada-image-wrapper">
+                <div class="sdada-image-wrapper animate-on-scroll">
                     <div class="image-slider" data-autoplay="3000">
                         <div class="slider-wrapper">
                             <img src="assets/images/sdada-images-2.jpg" alt="SDADA Campus 1">
@@ -104,7 +109,7 @@
                             <img src="assets/images/sdada-images-4.jpg" alt="SDADA Campus 3">
                             <img src="assets/images/sdada-images-5.jpg" alt="SDADA Campus 4">
                         </div>
-                        <div class="slider-controls">
+                        <div class="slider-controls" >
                             <button class="slider-btn prev" aria-label="Previous">‹</button>
                             <button class="slider-btn next" aria-label="Next">›</button>
                         </div>
@@ -116,7 +121,7 @@
             </div>
 
             <div class="schools-row main-grid">
-                <div class="spbsuitd-image-wrapper">
+                <div class="spbsuitd-image-wrapper animate-on-scroll">
                     <div class="image-slider" data-autoplay="3000">
                         <div class="slider-wrapper">
                             <img src="assets/images/spbsu-images-2.jpg" alt="SPbSUITD Building 1">
@@ -134,15 +139,15 @@
                             and Design</span>
                     </div>
                 </div>
-                <div class="spbsuitd-text">
-                    <h3 class="ru-title">ПРОМТЕХДИЗАЙН Санкт-Петербургский государственный университет промышленных
+                <div class="spbsuitd-text animate-on-scroll">
+                    <h3 class="ru-title up-anim">ПРОМТЕХДИЗАЙН Санкт-Петербургский государственный университет промышленных
                         технологий и дизайна</h3>
-                    <p class="cn-subtitle">圣彼得堡国立工业技术与设计大学</p>
-                    <div class="details details-block">
-                        <p class="highlight">工业设计专业</p>
-                        <p>俄罗斯最佳创新教育项目</p>
-                        <p class="highlight">3D工业设计与工程专业</p>
-                        <p>俄罗斯国家“2030优先计划”</br>行业领导力发展战略教育培养项目</p>
+                    <p class="cn-subtitle up-anim">圣彼得堡国立工业技术与设计大学</p>
+                    <div class="details details-block stagger-fade-in">
+                        <p class="highlight up-anim">工业设计专业</p>
+                        <p class="up-anim">俄罗斯最佳创新教育项目</p>
+                        <p class="highlight up-anim">3D工业设计与工程专业</p>
+                        <p class="up-anim">俄罗斯国家“2030优先计划”</br>行业领导力发展战略教育培养项目</p>
                     </div>
                 </div>
             </div>
@@ -276,6 +281,8 @@
 
     <script src="script.js"></script>
     <script src="scripts/background.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/hero-expand.js"></script>
 </body>
 
 </html>
