@@ -31,25 +31,63 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 document.addEventListener('DOMContentLoaded', function() {
-    var courseItems = document.querySelectorAll('.course-item');
+    var courseItems = document.querySelectorAll('.core-courses .course-item');
     var courseImages = document.querySelectorAll('.courses-image img');
 
-    if (courseItems.length > 0 && courseImages.length > 0) {
-        courseItems.forEach(function(item) {
-            item.addEventListener('mouseenter', function() {
-                var targetSrc = this.getAttribute('data-image');
-                if (!targetSrc) return;
+    if (courseItems.length === 0) return;
 
-                courseImages.forEach(function(img) {
-                    if (img.getAttribute('src') === targetSrc) {
-                        img.classList.add('active');
-                    } else {
-                        img.classList.remove('active');
-                    }
-                });
-            });
+    function setActiveImage(targetSrc) {
+        if (!targetSrc || courseImages.length === 0) return;
+        courseImages.forEach(function(img) {
+            if (img.getAttribute('src') === targetSrc) {
+                img.classList.add('active');
+            } else {
+                img.classList.remove('active');
+            }
         });
     }
+
+    function closeAllPanels() {
+        courseItems.forEach(function(item) {
+            var panelId = item.getAttribute('data-panel');
+            var panel = panelId ? document.getElementById(panelId) : null;
+            item.setAttribute('aria-expanded', 'false');
+            if (panel) panel.hidden = true;
+        });
+    }
+
+    function togglePanel(item) {
+        var panelId = item.getAttribute('data-panel');
+        var panel = panelId ? document.getElementById(panelId) : null;
+        if (!panel) return;
+
+        var expanded = item.getAttribute('aria-expanded') === 'true';
+        closeAllPanels();
+
+        if (!expanded) {
+            item.setAttribute('aria-expanded', 'true');
+            panel.hidden = false;
+        }
+
+        setActiveImage(item.getAttribute('data-image'));
+    }
+
+    courseItems.forEach(function(item) {
+        item.addEventListener('mouseenter', function() {
+            setActiveImage(item.getAttribute('data-image'));
+        });
+
+        item.addEventListener('click', function() {
+            togglePanel(item);
+        });
+
+        item.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                togglePanel(item);
+            }
+        });
+    });
 });
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -138,4 +176,106 @@ document.addEventListener('DOMContentLoaded', function() {
             });
         }
     }
+});
+
+// Schools image drag stack interaction
+document.addEventListener('DOMContentLoaded', function () {
+    var stacks = document.querySelectorAll('.image-stack');
+    if (!stacks.length) return;
+    if (!window.gsap || !window.Draggable) return;
+
+    window.gsap.registerPlugin(window.Draggable);
+
+    stacks.forEach(function (stack) {
+        var cards = Array.from(stack.querySelectorAll('.stack-card'));
+        if (!cards.length) return;
+        var initialPeekOffset = 28;
+        var hoverExpandOffset = 52;
+
+        function layoutStack(animated) {
+            var currentCards = Array.from(stack.querySelectorAll('.stack-card'));
+            currentCards.forEach(function (card, index) {
+                var tweenProps = {
+                    x: index * initialPeekOffset,
+                    y: index * 1.5,
+                    scale: 1 - index * 0.04,
+                    rotation: 0,
+                    opacity: 1,
+                    duration: 0.35,
+                    ease: 'power2.out'
+                };
+                card.style.zIndex = String(currentCards.length - index);
+                if (animated) {
+                    window.gsap.to(card, tweenProps);
+                } else {
+                    window.gsap.set(card, tweenProps);
+                }
+            });
+        }
+
+        function enableTopCardDrag() {
+            var currentCards = Array.from(stack.querySelectorAll('.stack-card'));
+            currentCards.forEach(function (card, index) {
+                var drag = window.Draggable.get(card);
+                var isTop = index === 0;
+
+                if (!drag && isTop) {
+                    window.Draggable.create(card, {
+                        type: 'x,y',
+                        edgeResistance: 0.7,
+                        zIndexBoost: false,
+                        onDragEnd: function () {
+                            var threshold = 110;
+                            if (Math.abs(this.x) > threshold) {
+                                var direction = this.x > 0 ? 1 : -1;
+                                window.gsap.to(this.target, {
+                                    x: direction * 520,
+                                    opacity: 0,
+                                    duration: 0.25,
+                                    onComplete: function () {
+                                        stack.appendChild(card);
+                                        window.gsap.set(card, { x: 0, y: 0, scale: 0.8, opacity: 0 });
+                                        layoutStack(true);
+                                        enableTopCardDrag();
+                                    }
+                                });
+                            } else {
+                                window.gsap.to(this.target, {
+                                    x: 0,
+                                    y: 0,
+                                    duration: 0.25,
+                                    ease: 'power2.out'
+                                });
+                            }
+                        }
+                    });
+                } else if (drag) {
+                    if (isTop) drag.enable();
+                    else drag.disable();
+                }
+            });
+        }
+
+        stack.addEventListener('mouseenter', function () {
+            var currentCards = Array.from(stack.querySelectorAll('.stack-card'));
+            currentCards.forEach(function (card, index) {
+                if (index === 0) return;
+                window.gsap.to(card, {
+                    x: index * hoverExpandOffset,
+                    y: 0,
+                    scale: 1,
+                    rotation: 0,
+                    duration: 0.3,
+                    ease: 'power2.out'
+                });
+            });
+        });
+
+        stack.addEventListener('mouseleave', function () {
+            layoutStack(true);
+        });
+
+        layoutStack(false);
+        enableTopCardDrag();
+    });
 });

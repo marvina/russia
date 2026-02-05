@@ -38,6 +38,7 @@
             <ul>
                 <li><a href="subpage.html">项目介绍</a></li>
                 <li><a href="syllabus.html">课程设置</a></li>
+                <li><a href="faculty.html">师资力量</a></li>
                 <li><a href="lecture.html">学术讲座</a></li>
                 <li><a href="news-list.html">新闻活动</a></li>
 
@@ -74,16 +75,18 @@
                 </div>
             </div>
             <div class="hero-image-wrapper">
-                <video autoplay loop muted playsinline class="hero-image" poster="assets/images/hero.png" id="hero-video">
+                <video autoplay loop muted playsinline class="hero-image" poster="assets/images/hero.png"
+                    id="hero-video">
                     <source src="assets/hero.mp4" type="video/mp4">
                     您的浏览器不支持 HTML5 视频。
                 </video>
                 <button id="video-control" class="video-control-btn" aria-label="Pause Video">
                     <svg class="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
                     </svg>
-                    <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display: none;">
-                        <path d="M8 5v14l11-7z"/>
+                    <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                        style="display: none;">
+                        <path d="M8 5v14l11-7z" />
                     </svg>
                 </button>
             </div>
@@ -102,17 +105,11 @@
                     </div>
                 </div>
                 <div class="sdada-image-wrapper animate-on-scroll">
-                    <div class="image-slider" data-autoplay="3000">
-                        <div class="slider-wrapper">
-                            <img src="assets/images/sdada-images-2.jpg" alt="SDADA Campus 1">
-                            <img src="assets/images/sdada-images-3.jpg" alt="SDADA Campus 2">
-                            <img src="assets/images/sdada-images-4.jpg" alt="SDADA Campus 3">
-                            <img src="assets/images/sdada-images-5.jpg" alt="SDADA Campus 4">
-                        </div>
-                        <div class="slider-controls" >
-                            <button class="slider-btn prev" aria-label="Previous">‹</button>
-                            <button class="slider-btn next" aria-label="Next">›</button>
-                        </div>
+                    <div class="image-stack" id="sdada-stack">
+                        <div class="stack-card"><img src="assets/images/sdada-images-2.jpg" alt="SDADA Campus 1"></div>
+                        <div class="stack-card"><img src="assets/images/sdada-images-3.jpg" alt="SDADA Campus 2"></div>
+                        <div class="stack-card"><img src="assets/images/sdada-images-4.jpg" alt="SDADA Campus 3"></div>
+                        <div class="stack-card"><img src="assets/images/sdada-images-5.jpg" alt="SDADA Campus 4"></div>
                     </div>
                     <div class="en-name-tag">
                         <span class="decorative-text">Shandong University of<br>Art and Design</span>
@@ -122,17 +119,18 @@
 
             <div class="schools-row main-grid">
                 <div class="spbsuitd-image-wrapper animate-on-scroll">
-                    <div class="image-slider" data-autoplay="3000">
-                        <div class="slider-wrapper">
-                            <img src="assets/images/spbsu-images-2.jpg" alt="SPbSUITD Building 1">
-                            <img src="assets/images/spbsu-images-3.jpg" alt="SPbSUITD Building 2">
-                            <img src="assets/images/spbsu-images-4.jpg" alt="SPbSUITD Building 3">
-                            <img src="assets/images/spbsu-images.jpg" alt="SPbSUITD Building 4">
+                    <div class="image-stack" id="spbsuitd-stack">
+                        <div class="stack-card"><img src="assets/images/spbsu-images-1.png" alt="SPbSUITD Building 1">
                         </div>
-                        <div class="slider-controls">
-                            <button class="slider-btn prev" aria-label="Previous">‹</button>
-                            <button class="slider-btn next" aria-label="Next">›</button>
+                        <div class="stack-card"><img src="assets/images/spbsu-images-2.png" alt="SPbSUITD Building 2">
                         </div>
+                        <div class="stack-card"><img src="assets/images/spbsu-images-3.png" alt="SPbSUITD Building 3">
+                        </div>
+                        <div class="stack-card"><img src="assets/images/spbsu-images-4.png" alt="SPbSUITD Building 4">
+                        </div>
+                        <div class="stack-card"><img src="assets/images/spbsu-images-5.png" alt="SPbSUITD Building 5">
+                        </div>
+
                     </div>
                     <div class="en-name-tag">
                         <span class="decorative-text-ru">Saint Petersburg State University of<br>Industrial Technologies
@@ -140,14 +138,33 @@
                     </div>
                 </div>
                 <div class="spbsuitd-text animate-on-scroll">
-                    <h3 class="ru-title up-anim">ПРОМТЕХДИЗАЙН Санкт-Петербургский государственный университет промышленных
+                    <h3 class="ru-title up-anim">ПРОМТЕХДИЗАЙН Санкт-Петербургский государственный университет
+                        промышленных
                         технологий и дизайна</h3>
                     <p class="cn-subtitle up-anim">圣彼得堡国立工业技术与设计大学</p>
                     <div class="details details-block stagger-fade-in">
-                        <p class="highlight up-anim">工业设计专业</p>
-                        <p class="up-anim">俄罗斯最佳创新教育项目</p>
-                        <p class="highlight up-anim">3D工业设计与工程专业</p>
-                        <p class="up-anim">俄罗斯国家“2030优先计划”</br>行业领导力发展战略教育培养项目</p>
+                        <ul class="up-anim">
+                            <li>
+                                <p>俄罗斯规模最大的艺术技术类高校</p>
+                            </li>
+                            <li>
+                                <p>入选俄罗斯联邦 “优先
+                                    2030”（Приоритет-2030）国家计划框架内的俄罗斯百强顶尖高校，是轻工业、纤维素纸浆工业、数字工业设计领域的人才培养领军高校
+                                </p>
+                            </li>
+                            <li>
+                                <p>在俄罗斯 “因泰尔法克斯”（Интерфакс）全国大学排名中，其教育质量位列俄罗斯第 18 名</p>
+                            </li>
+                            <li>
+                                <p>在俄罗斯 RAEX 机构（俄罗斯学术卓越排名机构）首次发布的俄罗斯本地高校排名中位列第 3 名</p>
+                            </li>
+                            <li>
+                                <p>近 7 年来，在设计专业招生质量方面稳居俄罗斯高校前三甲</p>
+                            </li>
+                            <li>
+                                <p>其教育项目入选 “全国学科综合排名第一梯队”</p>
+                            </li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -159,31 +176,31 @@
                 <h2 class="section-bg-title">学术讲座</h2>
                 <div class="lectures-carousel-wrapper">
                     <div class="lectures-carousel">
-                        <div class="lectures-track">
+                        <div class="lectures-track stagger-fade-in">
                             <article class="lecture-card">
                                 <div class="card-image">
                                     <img src="assets/images/rect3.png" alt="Winter Sports">
-                                    <span class="tag">主题一 Topic 1</span>
                                 </div>
                                 <div class="card-content">
+                                    <p class="card-date">下周一 下午三点</p>
                                     <h3>沉浸界面：AI 与交互设计的新范式</h3>
                                 </div>
                             </article>
                             <article class="lecture-card">
                                 <div class="card-image">
                                     <img src="assets/images/rect4.png" alt="Washington DC">
-                                    <span class="tag">主题二 Topic 2</span>
                                 </div>
                                 <div class="card-content">
+                                    <p class="card-date">下周一 下午三点</p>
                                     <h3>用户研究的进阶：我们到底忽略了什么？</h3>
                                 </div>
                             </article>
                             <article class="lecture-card">
                                 <div class="card-image">
                                     <img src="assets/images/rect5.png" alt="Abstract Art">
-                                    <span class="tag">主题三 Topic 3</span>
                                 </div>
                                 <div class="card-content">
+                                    <p class="card-date">下周一 下午三点</p>
                                     <h3>重塑思维：设计在未来的核心方法</h3>
                                 </div>
                             </article>
@@ -191,33 +208,33 @@
                             <article class="lecture-card">
                                 <div class="card-image">
                                     <img src="assets/images/rect3.png" alt="Design Ethics">
-                                    <span class="tag">主题四 Topic 4</span>
                                 </div>
                                 <div class="card-content">
+                                    <p class="card-date">下周一 下午三点</p>
                                     <h3>设计伦理：数字时代的责任与边界</h3>
                                 </div>
                             </article>
                             <article class="lecture-card">
                                 <div class="card-image">
                                     <img src="assets/images/rect4.png" alt="Sustainable Design">
-                                    <span class="tag">主题五 Topic 5</span>
                                 </div>
                                 <div class="card-content">
+                                    <p class="card-date">下周一 下午三点</p>
                                     <h3>可持续设计：从理念到实践的跨越</h3>
                                 </div>
                             </article>
                             <article class="lecture-card">
                                 <div class="card-image">
                                     <img src="assets/images/rect5.png" alt="Future Mobility">
-                                    <span class="tag">主题六 Topic 6</span>
                                 </div>
                                 <div class="card-content">
+                                    <p class="card-date">下周一 下午三点</p>
                                     <h3>未来出行：重新定义移动生活空间</h3>
                                 </div>
                             </article>
                         </div>
                     </div>
-                    <div class="lectures-controls">
+                    <div class="lectures-controls" style="display: none;">
                         <button class="carousel-btn prev" aria-label="Previous lectures">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -250,21 +267,33 @@
                         <img src="assets/images/rect5.png" alt="Course Preview">
                     </div>
                     <div class="courses-list">
-                        <div class="course-item" data-image="assets/images/course_side.png" tabindex="0">
+                        <div class="course-item" data-image="assets/images/course_side.png" data-panel="core-course-1"
+                            tabindex="0" role="button" aria-expanded="false" aria-controls="core-course-1">
                             <h3>产品设计方法</h3>
-
                         </div>
-                        <div class="course-item" data-image="assets/images/rect3.png" tabindex="0">
+                        <div id="core-course-1" class="core-course-panel" hidden>
+                            <p>系统介绍产品设计流程与方法，包括用户研究、需求分析、概念生成、原型迭代与设计验证，结合真实案例完成练习。</p>
+                        </div>
+                        <div class="course-item" data-image="assets/images/rect3.png" data-panel="core-course-2"
+                            tabindex="0" role="button" aria-expanded="false" aria-controls="core-course-2">
                             <h3>交互设计</h3>
-
                         </div>
-                        <div class="course-item" data-image="assets/images/rect4.png" tabindex="0">
+                        <div id="core-course-2" class="core-course-panel" hidden>
+                            <p>聚焦人与产品的交互体验，涵盖信息架构、界面设计原则、可用性测试与原型工具应用，强调以用户为中心的设计。</p>
+                        </div>
+                        <div class="course-item" data-image="assets/images/rect4.png" data-panel="core-course-3"
+                            tabindex="0" role="button" aria-expanded="false" aria-controls="core-course-3">
                             <h3>服务设计方法</h3>
-
                         </div>
-                        <div class="course-item" data-image="assets/images/rect5.png" tabindex="0">
+                        <div id="core-course-3" class="core-course-panel" hidden>
+                            <p>以用户旅程为核心，学习服务蓝图、接触点设计与跨渠道体验整合，掌握系统性思维构建完整服务方案。</p>
+                        </div>
+                        <div class="course-item" data-image="assets/images/rect5.png" data-panel="core-course-4"
+                            tabindex="0" role="button" aria-expanded="false" aria-controls="core-course-4">
                             <h3>智能产品设计</h3>
-
+                        </div>
+                        <div id="core-course-4" class="core-course-panel" hidden>
+                            <p>结合传感器、AI 与物联网开展智能交互产品设计，强调硬件/软件协同与数据驱动体验的落地实现。</p>
                         </div>
                         <a href="#" class="view-all">查看所有课程 ↗</a>
                     </div>
@@ -280,9 +309,12 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="scripts/background.js"></script>
-    <script src="scripts/animations.js"></script>
+
+    <script src="scripts/gsap.min.js"></script>
+    <script src="scripts/ScrollTrigger.min.js"></script>
+    <script src="scripts/Draggable.min.js"></script>
     <script src="scripts/hero-expand.js"></script>
+    <script src="scripts/animations.js"></script>
 </body>
 
 </html>
